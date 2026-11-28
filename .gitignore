@@ -1,3 +1,23 @@
-   __pycache__/
-   *.pyc
-   .venv/
+# Local Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.venv-ui/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Frontend dependencies and generated output
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+
+# Local configuration and temporary files
+.env
+.env.*
+!.env.example
+tmp/
+.DS_Store
+
+# Shareable archives are snapshots, not live source
+exports/*.zip
