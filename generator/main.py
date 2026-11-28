@@ -29,7 +29,7 @@ from generator.workbook import write_workbook
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--seed", type=int, default=11)
-    parser.add_argument("--output", type=Path, default=Path("cases.xlsx"))
+    parser.add_argument("--output", type=Path, default=Path("data/iteration1/cases.xlsx"))
     arguments = parser.parse_args()
     tables = generate_dataset(arguments.seed)
     write_workbook(tables, arguments.output)
