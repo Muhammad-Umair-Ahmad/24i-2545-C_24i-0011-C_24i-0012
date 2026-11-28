@@ -74,7 +74,7 @@ def run_rejection_tests(source, validate_function, error_class):
     lines = ["Required broken-copy checks:"]
     for case_row in cases:
         identifier, seed, case_number = case_row[:3]
-        folder = Path(__file__).resolve().parent / "tests" / f"case_{case_number:02d}"
+        folder = Path(__file__).resolve().parents[1] / "data" / "iteration1" / "fault_cases" / f"case_{case_number:02d}"
         folder.mkdir(parents=True, exist_ok=True)
         crate_row, crate = first_rows["crates"][identifier]
         wave_row, wave = first_rows["waves"][identifier]

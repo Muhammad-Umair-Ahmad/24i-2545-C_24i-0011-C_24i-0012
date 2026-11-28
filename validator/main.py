@@ -31,11 +31,11 @@ from validator.service import validate
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--input", type=Path, default=Path("cases.xlsx"))
+    parser.add_argument("--input", type=Path, default=Path("data/iteration1/cases.xlsx"))
     parser.add_argument(
         "--report",
         type=Path,
-        default=Path("validation_report.txt"),
+        default=Path("data/iteration1/validation_report.txt"),
         help="Iteration 1 validation report destination",
     )
     parser.add_argument(
