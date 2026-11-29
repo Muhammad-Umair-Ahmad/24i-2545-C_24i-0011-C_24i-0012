@@ -63,6 +63,20 @@ class RouteTests(unittest.TestCase):
             self.assertEqual(answer['cost'], reference.shortest(self.locations, self.roads, 3, blocked))
             check_route(self.locations, self.roads, blocked, 3, answer)
 
+    def test_unreachable_and_source(self):
+        self.assertIsNone(routes.plan(self.locations, self.roads, 3, [0, 1])['cost'])
+        self.assertEqual(routes.plan(self.locations, self.roads, 0)['path'], [0])
+
+    def test_invalid(self):
+        with self.assertRaises(ValueError):
+            routes.plan(self.locations, self.roads, 99)
+        with self.assertRaises(ValueError):
+            routes.plan(self.locations, self.roads, 3, [99])
+        bad = [dict(r) for r in self.roads]
+        bad[0]['minutes'] = -1
+        with self.assertRaises(ValueError):
+            routes.plan(self.locations, bad, 3)
+
 
 class PlanningTests(unittest.TestCase):
     def test_matrix_known_optimum(self):
