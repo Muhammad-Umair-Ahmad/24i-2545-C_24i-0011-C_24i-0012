@@ -12,6 +12,25 @@ def cargo(crates, capacity):
     return best
 
 
+def shortest(locations, roads, target, blocked=()):
+    costs = {r['loc_id']: float('inf') for r in locations}
+    penalties = {r['loc_id']: r['penalty'] for r in locations}
+    costs[0] = 0
+    for iteration in range(len(locations) - 1):
+        changed = False
+        for road in roads:
+            if road['road_no'] in blocked:
+                continue
+            for u, v in ((road['u'], road['v']), (road['v'], road['u'])):
+                new = costs[u] + road['minutes'] + penalties[v]
+                if new < costs[v]:
+                    costs[v] = new
+                    changed = True
+        if not changed:
+            break
+    return None if costs[target] == float('inf') else costs[target]
+
+
 def chain_cost(dimensions):
     """Enumerate all parenthesizations of a tiny matrix chain, without caching."""
     def solve(start, finish):

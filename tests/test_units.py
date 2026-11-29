@@ -2,8 +2,8 @@
 
 import random
 import unittest
-from src import inventory, planning
-from src.validation import check_load, check_chain, check_cuts
+from src import inventory, routes, planning
+from src.validation import check_load, check_route, check_chain, check_cuts
 from tests import reference
 
 
@@ -45,6 +45,37 @@ class InventoryTests(unittest.TestCase):
             answer = inventory.exact(rows, 14)
             self.assertEqual(answer['value'], reference.cargo(rows, 14))
             check_load(rows, 14, answer)
+
+
+class RouteTests(unittest.TestCase):
+    def setUp(self):
+        self.locations = [{'loc_id': i, 'penalty': p} for i, p in enumerate([0, 6, 0, 0])]
+        self.roads = [{'road_no': i, 'u': u, 'v': v, 'minutes': m} for i, (u, v, m) in
+                      enumerate([(0, 1, 1), (0, 2, 2), (2, 1, 1), (1, 3, 1), (2, 3, 2)])]
+
+    def test_destination_penalty_and_reference(self):
+        answer = routes.plan(self.locations, self.roads, 3)
+        self.assertEqual(answer['cost'], 4)
+        self.assertEqual(answer['fewest_path'], [0, 1, 3])
+        self.assertEqual(answer['fewest_cost'], 8)
+        for blocked in ([], [1], [0, 1]):
+            answer = routes.plan(self.locations, self.roads, 3, blocked)
+            self.assertEqual(answer['cost'], reference.shortest(self.locations, self.roads, 3, blocked))
+            check_route(self.locations, self.roads, blocked, 3, answer)
+
+    def test_unreachable_and_source(self):
+        self.assertIsNone(routes.plan(self.locations, self.roads, 3, [0, 1])['cost'])
+        self.assertEqual(routes.plan(self.locations, self.roads, 0)['path'], [0])
+
+    def test_invalid(self):
+        with self.assertRaises(ValueError):
+            routes.plan(self.locations, self.roads, 99)
+        with self.assertRaises(ValueError):
+            routes.plan(self.locations, self.roads, 3, [99])
+        bad = [dict(r) for r in self.roads]
+        bad[0]['minutes'] = -1
+        with self.assertRaises(ValueError):
+            routes.plan(self.locations, bad, 3)
 
 
 class PlanningTests(unittest.TestCase):
