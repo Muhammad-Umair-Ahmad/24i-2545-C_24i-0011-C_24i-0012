@@ -21,3 +21,4 @@ tmp/
 
 # Shareable archives are snapshots, not live source
 exports/*.zip
+commit.txt

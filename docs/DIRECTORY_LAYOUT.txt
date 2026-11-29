@@ -1,0 +1,29 @@
+UNIFIED LIFELINE PROJECT
+=======================
+Run all commands from the project root.
+
+./start_ui.sh   Start the local API and dashboard.
+./run.sh        Run generation, validation, tests and seven-day campaigns.
+
+One authoritative copy of each part:
+  generator/   Phase 1 dataset creation
+  validator/   Phase 1 validation and rejection checks
+  data/        current and original submitted data/evidence
+  src/         Phase 2 A/B/C/E/G algorithms and campaign integration
+  tests/       algorithm, reference and integration tests
+  api/         dashboard HTTP backend and adapter tests
+  frontend/    dashboard, editable inputs, 3D visualization and soundtrack
+  results/     saved measurements, plots and campaign results
+  docs/        team contribution plan and project organization notes
+  exports/     older ZIP handoffs; not current source
+
+The current dataset remains data/iteration1/cases.xlsx.
+The original submitted dataset remains data/iteration1/submitted_cases.xlsx.
+Original submitted rejection fixtures are in data/iteration1/submitted_fault_cases/.
+The preserved old ZIP has its original paths and is not updated automatically.
+
+Earlier root copies were moved to a recovery directory outside this project:
+/private/tmp/lifeline-before-merge-20261128-135418
+
+A durable copy of earlier source/notes (without duplicate workbook/results files):
+exports/pre-consolidation-legacy-source.zip

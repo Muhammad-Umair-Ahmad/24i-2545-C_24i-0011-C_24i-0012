@@ -1,5 +1,67 @@
-Group No: 11
-Members:
-- Muhammad Umair Ahmad (24i-2545)
-- Najam-Ul-Saqib  (24i-0011)
-- Khadija Usman (24i-0012)
+LIFELINE — GROUP 11
+==================
+
+Unified project: Phase 1 + Phase 2 + dashboard
+Selected modules: A, B, C, E, G
+
+1. Muhammad Umair Ahmad — 24i-2545
+   Data: A inventory generation and cargo claims.
+   Algorithms: A exact/greedy cargo; G matrix-chain and whole-drum cutting.
+   Tests: cargo/planning references, boundary cases and reconstruction checks;
+          engine/API contracts, custom-input isolation and frontend checks.
+   Experiments: cargo, matrix-chain and drum-cut runtime, memory and quality.
+   Report: A/G design, complexity, pseudocode, measurements and limitations;
+           engine and dashboard architecture and reproduction instructions.
+   Engine: loader, campaign coordinator, shared contracts and launch scripts.
+   Interface: all FastAPI backend and React frontend work, input editor,
+              3D visualization, responsive layout, music and sound controls.
+   Confirmed status: interface implementation and integration are complete.
+   Planned work packages: 6, including final interface review.
+
+2. Najam ul Saqib — 24i-0011
+   Data: B locations, roads, closure waves and network/workbook assembly.
+   Algorithms: B Dijkstra, BFS reachability, fewest-road baseline and paths.
+   Tests: weighted costs, destination penalties, closures, unreachable nodes,
+          routing references and B-to-A campaign reachability checks.
+   Experiments: routing runtime, memory, operation counts and baseline cost.
+   Report: B formulation, assumptions, complexity, pseudocode, routing
+           measurements and road-data failure modes.
+   Review: inspect A/G inputs and validate route displays with Umair;
+           demonstrate routing and campaign behavior during the viva.
+   Planned work packages: 7.
+
+3. Khadija Usman — 24i-0012
+   Data: C rescue windows, E radio inputs, G dimensions/prices and claims;
+         workbook validation, rejection fixtures and validation reporting.
+   Algorithms: C weighted scheduling/earliest finish; E KMP/naive matching,
+               edit distance/scripts and Huffman coding.
+   Tests: scheduling and radio references, overlap/boundary cases, edit
+          scripts, prefix codes and workbook rejection checks.
+   Experiments: windows, ordinary/near-miss search, edit distance and
+                compression; consolidate shared plots and evidence.
+   Report: C/E design, complexity, pseudocode, measurements and limitations;
+           consolidate each member's explanations into the final report.
+   Consolidation: merged the project components into a working unified
+                  project and resolved integration issues.
+   Confirmed status: project merging and consolidation are complete,
+                     as confirmed by the group.
+   Planned work packages: 8.
+
+Shared responsibilities
+-----------------------
+Each member owns the data review, algorithm choices, tests, experiments
+and written analysis for their assigned modules. Each member reviews the
+complete engine, verifies the final results and prepares for the viva.
+Coordinate edits to shared tests, validation, experiments and report files.
+Umair owns engine/API/frontend implementation; Khadija owns consolidation
+of the combined project. These are separate responsibilities.
+
+Contribution record
+-------------------
+The module allocation above is the agreed responsibility plan. Completed
+work is stated explicitly where confirmed by the group. Remaining reviews,
+experiments, report contributions and commits must be recorded as they are
+completed. The work-package counts are planning targets, not a claim about
+existing Git history or a requirement to split changes artificially.
+Each member commits their own work with their own account and preserves
+existing author credit. See commit.txt for the complete handoff checklist.
