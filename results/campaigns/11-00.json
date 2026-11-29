@@ -1,0 +1,3825 @@
+{
+  "case_id": "11-00",
+  "days": [
+    {
+      "day": 1,
+      "event": "Normal",
+      "input": {
+        "day": 1,
+        "event": "Normal",
+        "target": 1,
+        "capacity": 20,
+        "crates": [
+          {
+            "case_id": "11-00",
+            "crate_id": 1,
+            "cat": 0,
+            "weight": 1,
+            "value": 11,
+            "expiry": 23,
+            "serial": 52639860
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 2,
+            "cat": 1,
+            "weight": 10,
+            "value": 100,
+            "expiry": 52,
+            "serial": 69359863
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 3,
+            "cat": 0,
+            "weight": 10,
+            "value": 100,
+            "expiry": 754,
+            "serial": 73506765
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 4,
+            "cat": 1,
+            "weight": 19,
+            "value": 10,
+            "expiry": 78,
+            "serial": 83615073
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 5,
+            "cat": 0,
+            "weight": 19,
+            "value": 10,
+            "expiry": 949,
+            "serial": 91478179
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 6,
+            "cat": 1,
+            "weight": 19,
+            "value": 10,
+            "expiry": 296,
+            "serial": 88544831
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 7,
+            "cat": 0,
+            "weight": 19,
+            "value": 10,
+            "expiry": 245,
+            "serial": 72140656
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 8,
+            "cat": 1,
+            "weight": 19,
+            "value": 10,
+            "expiry": 553,
+            "serial": 58290327
+          }
+        ],
+        "roads": [
+          {
+            "case_id": "11-00",
+            "road_no": 0,
+            "u": 0,
+            "v": 1,
+            "minutes": 60,
+            "cable": 52
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 1,
+            "u": 0,
+            "v": 2,
+            "minutes": 1,
+            "cable": 17
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 2,
+            "u": 0,
+            "v": 3,
+            "minutes": 1,
+            "cable": 71
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 3,
+            "u": 1,
+            "v": 2,
+            "minutes": 1,
+            "cable": 68
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 4,
+            "u": 2,
+            "v": 3,
+            "minutes": 1,
+            "cable": 39
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 5,
+            "u": 3,
+            "v": 4,
+            "minutes": 1,
+            "cable": 26
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 6,
+            "u": 4,
+            "v": 5,
+            "minutes": 1,
+            "cable": 57
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 7,
+            "u": 5,
+            "v": 6,
+            "minutes": 1,
+            "cable": 83
+          }
+        ],
+        "locations": [
+          {
+            "case_id": "11-00",
+            "loc_id": 0,
+            "type": "D",
+            "penalty": 0
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 1,
+            "type": "S",
+            "penalty": 4
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 2,
+            "type": "H",
+            "penalty": 2
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 3,
+            "type": "J",
+            "penalty": 2
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 4,
+            "type": "J",
+            "penalty": 1
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 5,
+            "type": "J",
+            "penalty": 6
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 6,
+            "type": "H",
+            "penalty": 1
+          }
+        ],
+        "blocked": [],
+        "unselected_events": [],
+        "pipeline_dims": [
+          {
+            "case_id": "11-00",
+            "idx": 0,
+            "dim": 47
+          },
+          {
+            "case_id": "11-00",
+            "idx": 1,
+            "dim": 22
+          },
+          {
+            "case_id": "11-00",
+            "idx": 2,
+            "dim": 33
+          },
+          {
+            "case_id": "11-00",
+            "idx": 3,
+            "dim": 94
+          },
+          {
+            "case_id": "11-00",
+            "idx": 4,
+            "dim": 65
+          }
+        ],
+        "drum_prices": [
+          {
+            "case_id": "11-00",
+            "length": 1,
+            "price": 20
+          },
+          {
+            "case_id": "11-00",
+            "length": 2,
+            "price": 21
+          },
+          {
+            "case_id": "11-00",
+            "length": 3,
+            "price": 332
+          },
+          {
+            "case_id": "11-00",
+            "length": 4,
+            "price": 348
+          },
+          {
+            "case_id": "11-00",
+            "length": 5,
+            "price": 19
+          },
+          {
+            "case_id": "11-00",
+            "length": 6,
+            "price": 301
+          },
+          {
+            "case_id": "11-00",
+            "length": 7,
+            "price": 139
+          },
+          {
+            "case_id": "11-00",
+            "length": 8,
+            "price": 74
+          },
+          {
+            "case_id": "11-00",
+            "length": 9,
+            "price": 246
+          },
+          {
+            "case_id": "11-00",
+            "length": 10,
+            "price": 63
+          }
+        ],
+        "windows": [
+          {
+            "case_id": "11-00",
+            "window_id": 1,
+            "start": 0,
+            "finish": 10,
+            "value": 89
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 2,
+            "start": 10,
+            "finish": 20,
+            "value": 23
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 3,
+            "start": 20,
+            "finish": 30,
+            "value": 11
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 5,
+            "start": 719,
+            "finish": 969,
+            "value": 52
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 6,
+            "start": 1250,
+            "finish": 1352,
+            "value": 34
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 7,
+            "start": 406,
+            "finish": 485,
+            "value": 3
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 8,
+            "start": 1253,
+            "finish": 1419,
+            "value": 76
+          }
+        ]
+      },
+      "primary": {
+        "trip": true,
+        "outcome": "completed",
+        "route": {
+          "path": [
+            0,
+            2,
+            1
+          ],
+          "cost": 8,
+          "reachable": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "fewest_path": [
+            0,
+            1
+          ],
+          "fewest_cost": 64
+        },
+        "load": {
+          "ids": [
+            2,
+            3
+          ],
+          "weight": 20,
+          "value": 200
+        },
+        "windows": {
+          "ids": [
+            1,
+            2,
+            3,
+            7,
+            5,
+            8
+          ],
+          "count": 6,
+          "value": 254
+        },
+        "planning": {
+          "chain": {
+            "cost": 269874,
+            "tree": [
+              1,
+              [
+                [
+                  2,
+                  3
+                ],
+                4
+              ]
+            ],
+            "parenthesization": "(A1 x ((A2 x A3) x A4))",
+            "matrices": 4,
+            "shape": [
+              47,
+              65
+            ]
+          },
+          "drum": {
+            "length": 10,
+            "pieces": [
+              1,
+              3,
+              3,
+              3
+            ],
+            "value": 1016
+          }
+        },
+        "checks": {
+          "route": true,
+          "capacity": true,
+          "compatibility": true,
+          "chain": true,
+          "cuts": true
+        }
+      },
+      "baseline": {
+        "trip": true,
+        "outcome": "completed",
+        "route": {
+          "path": [
+            0,
+            1
+          ],
+          "cost": 64,
+          "reachable": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "fewest_path": [
+            0,
+            1
+          ],
+          "fewest_cost": 64
+        },
+        "load": {
+          "ids": [
+            1,
+            2
+          ],
+          "weight": 11,
+          "value": 111
+        },
+        "windows": {
+          "ids": [
+            1,
+            2,
+            3,
+            7,
+            5,
+            6
+          ],
+          "count": 6,
+          "value": 212
+        },
+        "planning": {
+          "chain": {
+            "cost": 467086,
+            "tree": [
+              [
+                [
+                  1,
+                  2
+                ],
+                3
+              ],
+              4
+            ],
+            "parenthesization": "(((A1 x A2) x A3) x A4)",
+            "matrices": 4,
+            "shape": [
+              47,
+              65
+            ]
+          },
+          "drum": {
+            "length": 10,
+            "pieces": [
+              3,
+              3,
+              3,
+              1
+            ],
+            "value": 1016
+          }
+        },
+        "checks": {
+          "route": true,
+          "capacity": true,
+          "compatibility": true,
+          "chain": true,
+          "cuts": true
+        }
+      },
+      "difference": {
+        "cargo_value_gain": 89,
+        "rescue_value_gain": 42,
+        "route_cost_saved": 56,
+        "matrix_cost_saved": 197212,
+        "drum_value_gain": 0
+      },
+      "radio_checks": {
+        "same_matches": true,
+        "same_edit_distance": true,
+        "same_payload_bits": true
+      }
+    },
+    {
+      "day": 2,
+      "event": "Storm",
+      "input": {
+        "day": 2,
+        "event": "Storm",
+        "target": 2,
+        "capacity": 20,
+        "crates": [
+          {
+            "case_id": "11-00",
+            "crate_id": 1,
+            "cat": 0,
+            "weight": 1,
+            "value": 11,
+            "expiry": 23,
+            "serial": 52639860
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 2,
+            "cat": 1,
+            "weight": 10,
+            "value": 100,
+            "expiry": 52,
+            "serial": 69359863
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 3,
+            "cat": 0,
+            "weight": 10,
+            "value": 100,
+            "expiry": 754,
+            "serial": 73506765
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 4,
+            "cat": 1,
+            "weight": 19,
+            "value": 10,
+            "expiry": 78,
+            "serial": 83615073
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 5,
+            "cat": 0,
+            "weight": 19,
+            "value": 10,
+            "expiry": 949,
+            "serial": 91478179
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 6,
+            "cat": 1,
+            "weight": 19,
+            "value": 10,
+            "expiry": 296,
+            "serial": 88544831
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 7,
+            "cat": 0,
+            "weight": 19,
+            "value": 10,
+            "expiry": 245,
+            "serial": 72140656
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 8,
+            "cat": 1,
+            "weight": 19,
+            "value": 10,
+            "expiry": 553,
+            "serial": 58290327
+          }
+        ],
+        "roads": [
+          {
+            "case_id": "11-00",
+            "road_no": 0,
+            "u": 0,
+            "v": 1,
+            "minutes": 90,
+            "cable": 52
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 1,
+            "u": 0,
+            "v": 2,
+            "minutes": 2,
+            "cable": 17
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 2,
+            "u": 0,
+            "v": 3,
+            "minutes": 2,
+            "cable": 71
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 3,
+            "u": 1,
+            "v": 2,
+            "minutes": 2,
+            "cable": 68
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 4,
+            "u": 2,
+            "v": 3,
+            "minutes": 2,
+            "cable": 39
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 5,
+            "u": 3,
+            "v": 4,
+            "minutes": 2,
+            "cable": 26
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 6,
+            "u": 4,
+            "v": 5,
+            "minutes": 2,
+            "cable": 57
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 7,
+            "u": 5,
+            "v": 6,
+            "minutes": 2,
+            "cable": 83
+          }
+        ],
+        "locations": [
+          {
+            "case_id": "11-00",
+            "loc_id": 0,
+            "type": "D",
+            "penalty": 0
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 1,
+            "type": "S",
+            "penalty": 4
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 2,
+            "type": "H",
+            "penalty": 2
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 3,
+            "type": "J",
+            "penalty": 2
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 4,
+            "type": "J",
+            "penalty": 1
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 5,
+            "type": "J",
+            "penalty": 6
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 6,
+            "type": "H",
+            "penalty": 1
+          }
+        ],
+        "blocked": [
+          6
+        ],
+        "unselected_events": [
+          {
+            "kind": "alarm_arrival",
+            "tick": 0,
+            "priority": 9,
+            "status": "recorded only; outside selected modules"
+          }
+        ],
+        "pipeline_dims": [
+          {
+            "case_id": "11-00",
+            "idx": 0,
+            "dim": 47
+          },
+          {
+            "case_id": "11-00",
+            "idx": 1,
+            "dim": 22
+          },
+          {
+            "case_id": "11-00",
+            "idx": 2,
+            "dim": 33
+          },
+          {
+            "case_id": "11-00",
+            "idx": 3,
+            "dim": 94
+          },
+          {
+            "case_id": "11-00",
+            "idx": 4,
+            "dim": 65
+          }
+        ],
+        "drum_prices": [
+          {
+            "case_id": "11-00",
+            "length": 1,
+            "price": 20
+          },
+          {
+            "case_id": "11-00",
+            "length": 2,
+            "price": 21
+          },
+          {
+            "case_id": "11-00",
+            "length": 3,
+            "price": 332
+          },
+          {
+            "case_id": "11-00",
+            "length": 4,
+            "price": 348
+          },
+          {
+            "case_id": "11-00",
+            "length": 5,
+            "price": 19
+          },
+          {
+            "case_id": "11-00",
+            "length": 6,
+            "price": 301
+          },
+          {
+            "case_id": "11-00",
+            "length": 7,
+            "price": 139
+          },
+          {
+            "case_id": "11-00",
+            "length": 8,
+            "price": 74
+          },
+          {
+            "case_id": "11-00",
+            "length": 9,
+            "price": 246
+          },
+          {
+            "case_id": "11-00",
+            "length": 10,
+            "price": 63
+          }
+        ],
+        "windows": [
+          {
+            "case_id": "11-00",
+            "window_id": 1,
+            "start": 0,
+            "finish": 10,
+            "value": 89
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 2,
+            "start": 10,
+            "finish": 20,
+            "value": 23
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 4,
+            "start": 958,
+            "finish": 1029,
+            "value": 17
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 5,
+            "start": 719,
+            "finish": 969,
+            "value": 52
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 6,
+            "start": 1250,
+            "finish": 1352,
+            "value": 34
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 7,
+            "start": 406,
+            "finish": 485,
+            "value": 3
+          }
+        ]
+      },
+      "primary": {
+        "trip": true,
+        "outcome": "completed",
+        "route": {
+          "path": [
+            0,
+            2
+          ],
+          "cost": 4,
+          "reachable": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "fewest_path": [
+            0,
+            2
+          ],
+          "fewest_cost": 4
+        },
+        "load": {
+          "ids": [
+            2,
+            3
+          ],
+          "weight": 20,
+          "value": 200
+        },
+        "windows": {
+          "ids": [
+            1,
+            2,
+            7,
+            5,
+            6
+          ],
+          "count": 5,
+          "value": 201
+        },
+        "planning": {
+          "chain": {
+            "cost": 269874,
+            "tree": [
+              1,
+              [
+                [
+                  2,
+                  3
+                ],
+                4
+              ]
+            ],
+            "parenthesization": "(A1 x ((A2 x A3) x A4))",
+            "matrices": 4,
+            "shape": [
+              47,
+              65
+            ]
+          },
+          "drum": {
+            "length": 10,
+            "pieces": [
+              1,
+              3,
+              3,
+              3
+            ],
+            "value": 1016
+          }
+        },
+        "checks": {
+          "route": true,
+          "capacity": true,
+          "compatibility": true,
+          "chain": true,
+          "cuts": true
+        }
+      },
+      "baseline": {
+        "trip": true,
+        "outcome": "completed",
+        "route": {
+          "path": [
+            0,
+            2
+          ],
+          "cost": 4,
+          "reachable": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "fewest_path": [
+            0,
+            2
+          ],
+          "fewest_cost": 4
+        },
+        "load": {
+          "ids": [
+            1,
+            2
+          ],
+          "weight": 11,
+          "value": 111
+        },
+        "windows": {
+          "ids": [
+            1,
+            2,
+            7,
+            5,
+            6
+          ],
+          "count": 5,
+          "value": 201
+        },
+        "planning": {
+          "chain": {
+            "cost": 467086,
+            "tree": [
+              [
+                [
+                  1,
+                  2
+                ],
+                3
+              ],
+              4
+            ],
+            "parenthesization": "(((A1 x A2) x A3) x A4)",
+            "matrices": 4,
+            "shape": [
+              47,
+              65
+            ]
+          },
+          "drum": {
+            "length": 10,
+            "pieces": [
+              3,
+              3,
+              3,
+              1
+            ],
+            "value": 1016
+          }
+        },
+        "checks": {
+          "route": true,
+          "capacity": true,
+          "compatibility": true,
+          "chain": true,
+          "cuts": true
+        }
+      },
+      "difference": {
+        "cargo_value_gain": 89,
+        "rescue_value_gain": 0,
+        "route_cost_saved": 0,
+        "matrix_cost_saved": 197212,
+        "drum_value_gain": 0
+      },
+      "radio_checks": {
+        "same_matches": true,
+        "same_edit_distance": true,
+        "same_payload_bits": true
+      }
+    },
+    {
+      "day": 3,
+      "event": "Food shortage",
+      "input": {
+        "day": 3,
+        "event": "Food shortage",
+        "target": 6,
+        "capacity": 20,
+        "crates": [
+          {
+            "case_id": "11-00",
+            "crate_id": 1,
+            "cat": 0,
+            "weight": 1,
+            "value": 22,
+            "expiry": 23,
+            "serial": 52639860
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 2,
+            "cat": 1,
+            "weight": 10,
+            "value": 100,
+            "expiry": 52,
+            "serial": 69359863
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 3,
+            "cat": 0,
+            "weight": 10,
+            "value": 200,
+            "expiry": 754,
+            "serial": 73506765
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 4,
+            "cat": 1,
+            "weight": 19,
+            "value": 10,
+            "expiry": 78,
+            "serial": 83615073
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 5,
+            "cat": 0,
+            "weight": 19,
+            "value": 20,
+            "expiry": 949,
+            "serial": 91478179
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 6,
+            "cat": 1,
+            "weight": 19,
+            "value": 10,
+            "expiry": 296,
+            "serial": 88544831
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 7,
+            "cat": 0,
+            "weight": 19,
+            "value": 20,
+            "expiry": 245,
+            "serial": 72140656
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 8,
+            "cat": 1,
+            "weight": 19,
+            "value": 10,
+            "expiry": 553,
+            "serial": 58290327
+          }
+        ],
+        "roads": [
+          {
+            "case_id": "11-00",
+            "road_no": 0,
+            "u": 0,
+            "v": 1,
+            "minutes": 60,
+            "cable": 52
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 1,
+            "u": 0,
+            "v": 2,
+            "minutes": 1,
+            "cable": 17
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 2,
+            "u": 0,
+            "v": 3,
+            "minutes": 1,
+            "cable": 71
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 3,
+            "u": 1,
+            "v": 2,
+            "minutes": 1,
+            "cable": 68
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 4,
+            "u": 2,
+            "v": 3,
+            "minutes": 1,
+            "cable": 39
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 5,
+            "u": 3,
+            "v": 4,
+            "minutes": 1,
+            "cable": 26
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 6,
+            "u": 4,
+            "v": 5,
+            "minutes": 1,
+            "cable": 57
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 7,
+            "u": 5,
+            "v": 6,
+            "minutes": 1,
+            "cable": 83
+          }
+        ],
+        "locations": [
+          {
+            "case_id": "11-00",
+            "loc_id": 0,
+            "type": "D",
+            "penalty": 0
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 1,
+            "type": "S",
+            "penalty": 4
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 2,
+            "type": "H",
+            "penalty": 2
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 3,
+            "type": "J",
+            "penalty": 2
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 4,
+            "type": "J",
+            "penalty": 1
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 5,
+            "type": "J",
+            "penalty": 6
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 6,
+            "type": "H",
+            "penalty": 1
+          }
+        ],
+        "blocked": [
+          7
+        ],
+        "unselected_events": [],
+        "pipeline_dims": [
+          {
+            "case_id": "11-00",
+            "idx": 0,
+            "dim": 47
+          },
+          {
+            "case_id": "11-00",
+            "idx": 1,
+            "dim": 22
+          },
+          {
+            "case_id": "11-00",
+            "idx": 2,
+            "dim": 33
+          },
+          {
+            "case_id": "11-00",
+            "idx": 3,
+            "dim": 94
+          },
+          {
+            "case_id": "11-00",
+            "idx": 4,
+            "dim": 65
+          }
+        ],
+        "drum_prices": [
+          {
+            "case_id": "11-00",
+            "length": 1,
+            "price": 20
+          },
+          {
+            "case_id": "11-00",
+            "length": 2,
+            "price": 21
+          },
+          {
+            "case_id": "11-00",
+            "length": 3,
+            "price": 332
+          },
+          {
+            "case_id": "11-00",
+            "length": 4,
+            "price": 348
+          },
+          {
+            "case_id": "11-00",
+            "length": 5,
+            "price": 19
+          },
+          {
+            "case_id": "11-00",
+            "length": 6,
+            "price": 301
+          },
+          {
+            "case_id": "11-00",
+            "length": 7,
+            "price": 139
+          },
+          {
+            "case_id": "11-00",
+            "length": 8,
+            "price": 74
+          },
+          {
+            "case_id": "11-00",
+            "length": 9,
+            "price": 246
+          },
+          {
+            "case_id": "11-00",
+            "length": 10,
+            "price": 63
+          }
+        ],
+        "windows": [
+          {
+            "case_id": "11-00",
+            "window_id": 1,
+            "start": 0,
+            "finish": 10,
+            "value": 89
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 3,
+            "start": 20,
+            "finish": 30,
+            "value": 11
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 4,
+            "start": 958,
+            "finish": 1029,
+            "value": 17
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 5,
+            "start": 719,
+            "finish": 969,
+            "value": 52
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 6,
+            "start": 1250,
+            "finish": 1352,
+            "value": 34
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 8,
+            "start": 1253,
+            "finish": 1419,
+            "value": 76
+          }
+        ]
+      },
+      "primary": {
+        "trip": false,
+        "outcome": "skipped: unreachable destination",
+        "route": {
+          "path": [],
+          "cost": null,
+          "reachable": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "fewest_path": [],
+          "fewest_cost": null
+        },
+        "load": {
+          "ids": [],
+          "weight": 0,
+          "value": 0
+        },
+        "windows": {
+          "ids": [
+            1,
+            3,
+            5,
+            8
+          ],
+          "count": 4,
+          "value": 228
+        },
+        "planning": {
+          "chain": {
+            "cost": 269874,
+            "tree": [
+              1,
+              [
+                [
+                  2,
+                  3
+                ],
+                4
+              ]
+            ],
+            "parenthesization": "(A1 x ((A2 x A3) x A4))",
+            "matrices": 4,
+            "shape": [
+              47,
+              65
+            ]
+          },
+          "drum": {
+            "length": 10,
+            "pieces": [
+              1,
+              3,
+              3,
+              3
+            ],
+            "value": 1016
+          }
+        },
+        "checks": {
+          "route": true,
+          "capacity": true,
+          "compatibility": true,
+          "chain": true,
+          "cuts": true
+        }
+      },
+      "baseline": {
+        "trip": false,
+        "outcome": "skipped: unreachable destination",
+        "route": {
+          "path": [],
+          "cost": null,
+          "reachable": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "fewest_path": [],
+          "fewest_cost": null
+        },
+        "load": {
+          "ids": [],
+          "weight": 0,
+          "value": 0
+        },
+        "windows": {
+          "ids": [
+            1,
+            3,
+            5,
+            6
+          ],
+          "count": 4,
+          "value": 186
+        },
+        "planning": {
+          "chain": {
+            "cost": 467086,
+            "tree": [
+              [
+                [
+                  1,
+                  2
+                ],
+                3
+              ],
+              4
+            ],
+            "parenthesization": "(((A1 x A2) x A3) x A4)",
+            "matrices": 4,
+            "shape": [
+              47,
+              65
+            ]
+          },
+          "drum": {
+            "length": 10,
+            "pieces": [
+              3,
+              3,
+              3,
+              1
+            ],
+            "value": 1016
+          }
+        },
+        "checks": {
+          "route": true,
+          "capacity": true,
+          "compatibility": true,
+          "chain": true,
+          "cuts": true
+        }
+      },
+      "difference": {
+        "cargo_value_gain": 0,
+        "rescue_value_gain": 42,
+        "route_cost_saved": null,
+        "matrix_cost_saved": 197212,
+        "drum_value_gain": 0
+      },
+      "radio_checks": {
+        "same_matches": true,
+        "same_edit_distance": true,
+        "same_payload_bits": true
+      }
+    },
+    {
+      "day": 4,
+      "event": "Dangerous area",
+      "input": {
+        "day": 4,
+        "event": "Dangerous area",
+        "target": 1,
+        "capacity": 20,
+        "crates": [
+          {
+            "case_id": "11-00",
+            "crate_id": 1,
+            "cat": 0,
+            "weight": 1,
+            "value": 11,
+            "expiry": 23,
+            "serial": 52639860
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 2,
+            "cat": 1,
+            "weight": 10,
+            "value": 100,
+            "expiry": 52,
+            "serial": 69359863
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 3,
+            "cat": 0,
+            "weight": 10,
+            "value": 100,
+            "expiry": 754,
+            "serial": 73506765
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 4,
+            "cat": 1,
+            "weight": 19,
+            "value": 10,
+            "expiry": 78,
+            "serial": 83615073
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 5,
+            "cat": 0,
+            "weight": 19,
+            "value": 10,
+            "expiry": 949,
+            "serial": 91478179
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 6,
+            "cat": 1,
+            "weight": 19,
+            "value": 10,
+            "expiry": 296,
+            "serial": 88544831
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 7,
+            "cat": 0,
+            "weight": 19,
+            "value": 10,
+            "expiry": 245,
+            "serial": 72140656
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 8,
+            "cat": 1,
+            "weight": 19,
+            "value": 10,
+            "expiry": 553,
+            "serial": 58290327
+          }
+        ],
+        "roads": [
+          {
+            "case_id": "11-00",
+            "road_no": 0,
+            "u": 0,
+            "v": 1,
+            "minutes": 60,
+            "cable": 52
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 1,
+            "u": 0,
+            "v": 2,
+            "minutes": 1,
+            "cable": 17
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 2,
+            "u": 0,
+            "v": 3,
+            "minutes": 1,
+            "cable": 71
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 3,
+            "u": 1,
+            "v": 2,
+            "minutes": 1,
+            "cable": 68
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 4,
+            "u": 2,
+            "v": 3,
+            "minutes": 1,
+            "cable": 39
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 5,
+            "u": 3,
+            "v": 4,
+            "minutes": 1,
+            "cable": 26
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 6,
+            "u": 4,
+            "v": 5,
+            "minutes": 1,
+            "cable": 57
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 7,
+            "u": 5,
+            "v": 6,
+            "minutes": 1,
+            "cable": 83
+          }
+        ],
+        "locations": [
+          {
+            "case_id": "11-00",
+            "loc_id": 0,
+            "type": "D",
+            "penalty": 0
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 1,
+            "type": "S",
+            "penalty": 8
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 2,
+            "type": "H",
+            "penalty": 4
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 3,
+            "type": "J",
+            "penalty": 4
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 4,
+            "type": "J",
+            "penalty": 1
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 5,
+            "type": "J",
+            "penalty": 12
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 6,
+            "type": "H",
+            "penalty": 1
+          }
+        ],
+        "blocked": [
+          3
+        ],
+        "unselected_events": [],
+        "pipeline_dims": [
+          {
+            "case_id": "11-00",
+            "idx": 0,
+            "dim": 47
+          },
+          {
+            "case_id": "11-00",
+            "idx": 1,
+            "dim": 22
+          },
+          {
+            "case_id": "11-00",
+            "idx": 2,
+            "dim": 33
+          },
+          {
+            "case_id": "11-00",
+            "idx": 3,
+            "dim": 94
+          },
+          {
+            "case_id": "11-00",
+            "idx": 4,
+            "dim": 65
+          }
+        ],
+        "drum_prices": [
+          {
+            "case_id": "11-00",
+            "length": 1,
+            "price": 20
+          },
+          {
+            "case_id": "11-00",
+            "length": 2,
+            "price": 21
+          },
+          {
+            "case_id": "11-00",
+            "length": 3,
+            "price": 332
+          },
+          {
+            "case_id": "11-00",
+            "length": 4,
+            "price": 348
+          },
+          {
+            "case_id": "11-00",
+            "length": 5,
+            "price": 19
+          },
+          {
+            "case_id": "11-00",
+            "length": 6,
+            "price": 301
+          },
+          {
+            "case_id": "11-00",
+            "length": 7,
+            "price": 139
+          },
+          {
+            "case_id": "11-00",
+            "length": 8,
+            "price": 74
+          },
+          {
+            "case_id": "11-00",
+            "length": 9,
+            "price": 246
+          },
+          {
+            "case_id": "11-00",
+            "length": 10,
+            "price": 63
+          }
+        ],
+        "windows": [
+          {
+            "case_id": "11-00",
+            "window_id": 2,
+            "start": 10,
+            "finish": 20,
+            "value": 23
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 3,
+            "start": 20,
+            "finish": 30,
+            "value": 11
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 4,
+            "start": 958,
+            "finish": 1029,
+            "value": 17
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 5,
+            "start": 719,
+            "finish": 969,
+            "value": 52
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 7,
+            "start": 406,
+            "finish": 485,
+            "value": 3
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 8,
+            "start": 1253,
+            "finish": 1419,
+            "value": 76
+          }
+        ]
+      },
+      "primary": {
+        "trip": true,
+        "outcome": "completed",
+        "route": {
+          "path": [
+            0,
+            1
+          ],
+          "cost": 68,
+          "reachable": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "fewest_path": [
+            0,
+            1
+          ],
+          "fewest_cost": 68
+        },
+        "load": {
+          "ids": [
+            2,
+            3
+          ],
+          "weight": 20,
+          "value": 200
+        },
+        "windows": {
+          "ids": [
+            2,
+            3,
+            7,
+            5,
+            8
+          ],
+          "count": 5,
+          "value": 165
+        },
+        "planning": {
+          "chain": {
+            "cost": 269874,
+            "tree": [
+              1,
+              [
+                [
+                  2,
+                  3
+                ],
+                4
+              ]
+            ],
+            "parenthesization": "(A1 x ((A2 x A3) x A4))",
+            "matrices": 4,
+            "shape": [
+              47,
+              65
+            ]
+          },
+          "drum": {
+            "length": 10,
+            "pieces": [
+              1,
+              3,
+              3,
+              3
+            ],
+            "value": 1016
+          }
+        },
+        "checks": {
+          "route": true,
+          "capacity": true,
+          "compatibility": true,
+          "chain": true,
+          "cuts": true
+        }
+      },
+      "baseline": {
+        "trip": true,
+        "outcome": "completed",
+        "route": {
+          "path": [
+            0,
+            1
+          ],
+          "cost": 68,
+          "reachable": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "fewest_path": [
+            0,
+            1
+          ],
+          "fewest_cost": 68
+        },
+        "load": {
+          "ids": [
+            1,
+            2
+          ],
+          "weight": 11,
+          "value": 111
+        },
+        "windows": {
+          "ids": [
+            2,
+            3,
+            7,
+            5,
+            8
+          ],
+          "count": 5,
+          "value": 165
+        },
+        "planning": {
+          "chain": {
+            "cost": 467086,
+            "tree": [
+              [
+                [
+                  1,
+                  2
+                ],
+                3
+              ],
+              4
+            ],
+            "parenthesization": "(((A1 x A2) x A3) x A4)",
+            "matrices": 4,
+            "shape": [
+              47,
+              65
+            ]
+          },
+          "drum": {
+            "length": 10,
+            "pieces": [
+              3,
+              3,
+              3,
+              1
+            ],
+            "value": 1016
+          }
+        },
+        "checks": {
+          "route": true,
+          "capacity": true,
+          "compatibility": true,
+          "chain": true,
+          "cuts": true
+        }
+      },
+      "difference": {
+        "cargo_value_gain": 89,
+        "rescue_value_gain": 0,
+        "route_cost_saved": 0,
+        "matrix_cost_saved": 197212,
+        "drum_value_gain": 0
+      },
+      "radio_checks": {
+        "same_matches": true,
+        "same_edit_distance": true,
+        "same_payload_bits": true
+      }
+    },
+    {
+      "day": 5,
+      "event": "Medical emergency",
+      "input": {
+        "day": 5,
+        "event": "Medical emergency",
+        "target": 2,
+        "capacity": 20,
+        "crates": [
+          {
+            "case_id": "11-00",
+            "crate_id": 1,
+            "cat": 0,
+            "weight": 1,
+            "value": 11,
+            "expiry": 23,
+            "serial": 52639860
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 2,
+            "cat": 1,
+            "weight": 10,
+            "value": 100,
+            "expiry": 52,
+            "serial": 69359863
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 3,
+            "cat": 0,
+            "weight": 10,
+            "value": 100,
+            "expiry": 754,
+            "serial": 73506765
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 4,
+            "cat": 1,
+            "weight": 19,
+            "value": 10,
+            "expiry": 78,
+            "serial": 83615073
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 5,
+            "cat": 0,
+            "weight": 19,
+            "value": 10,
+            "expiry": 949,
+            "serial": 91478179
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 6,
+            "cat": 1,
+            "weight": 19,
+            "value": 10,
+            "expiry": 296,
+            "serial": 88544831
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 7,
+            "cat": 0,
+            "weight": 19,
+            "value": 10,
+            "expiry": 245,
+            "serial": 72140656
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 8,
+            "cat": 1,
+            "weight": 19,
+            "value": 10,
+            "expiry": 553,
+            "serial": 58290327
+          }
+        ],
+        "roads": [
+          {
+            "case_id": "11-00",
+            "road_no": 0,
+            "u": 0,
+            "v": 1,
+            "minutes": 60,
+            "cable": 52
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 1,
+            "u": 0,
+            "v": 2,
+            "minutes": 1,
+            "cable": 17
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 2,
+            "u": 0,
+            "v": 3,
+            "minutes": 1,
+            "cable": 71
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 3,
+            "u": 1,
+            "v": 2,
+            "minutes": 1,
+            "cable": 68
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 4,
+            "u": 2,
+            "v": 3,
+            "minutes": 1,
+            "cable": 39
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 5,
+            "u": 3,
+            "v": 4,
+            "minutes": 1,
+            "cable": 26
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 6,
+            "u": 4,
+            "v": 5,
+            "minutes": 1,
+            "cable": 57
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 7,
+            "u": 5,
+            "v": 6,
+            "minutes": 1,
+            "cable": 83
+          }
+        ],
+        "locations": [
+          {
+            "case_id": "11-00",
+            "loc_id": 0,
+            "type": "D",
+            "penalty": 0
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 1,
+            "type": "S",
+            "penalty": 4
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 2,
+            "type": "H",
+            "penalty": 2
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 3,
+            "type": "J",
+            "penalty": 2
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 4,
+            "type": "J",
+            "penalty": 1
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 5,
+            "type": "J",
+            "penalty": 6
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 6,
+            "type": "H",
+            "penalty": 1
+          }
+        ],
+        "blocked": [
+          6
+        ],
+        "unselected_events": [
+          {
+            "kind": "alarm_arrival",
+            "tick": 0,
+            "priority": 10,
+            "status": "recorded only; outside selected modules"
+          }
+        ],
+        "pipeline_dims": [
+          {
+            "case_id": "11-00",
+            "idx": 0,
+            "dim": 47
+          },
+          {
+            "case_id": "11-00",
+            "idx": 1,
+            "dim": 22
+          },
+          {
+            "case_id": "11-00",
+            "idx": 2,
+            "dim": 33
+          },
+          {
+            "case_id": "11-00",
+            "idx": 3,
+            "dim": 94
+          },
+          {
+            "case_id": "11-00",
+            "idx": 4,
+            "dim": 65
+          }
+        ],
+        "drum_prices": [
+          {
+            "case_id": "11-00",
+            "length": 1,
+            "price": 20
+          },
+          {
+            "case_id": "11-00",
+            "length": 2,
+            "price": 21
+          },
+          {
+            "case_id": "11-00",
+            "length": 3,
+            "price": 332
+          },
+          {
+            "case_id": "11-00",
+            "length": 4,
+            "price": 348
+          },
+          {
+            "case_id": "11-00",
+            "length": 5,
+            "price": 19
+          },
+          {
+            "case_id": "11-00",
+            "length": 6,
+            "price": 301
+          },
+          {
+            "case_id": "11-00",
+            "length": 7,
+            "price": 139
+          },
+          {
+            "case_id": "11-00",
+            "length": 8,
+            "price": 74
+          },
+          {
+            "case_id": "11-00",
+            "length": 9,
+            "price": 246
+          },
+          {
+            "case_id": "11-00",
+            "length": 10,
+            "price": 63
+          }
+        ],
+        "windows": [
+          {
+            "case_id": "11-00",
+            "window_id": 1,
+            "start": 0,
+            "finish": 10,
+            "value": 89
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 2,
+            "start": 10,
+            "finish": 20,
+            "value": 23
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 3,
+            "start": 20,
+            "finish": 30,
+            "value": 11
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 4,
+            "start": 958,
+            "finish": 1029,
+            "value": 17
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 6,
+            "start": 1250,
+            "finish": 1352,
+            "value": 34
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 7,
+            "start": 406,
+            "finish": 485,
+            "value": 3
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 8,
+            "start": 1253,
+            "finish": 1419,
+            "value": 76
+          }
+        ]
+      },
+      "primary": {
+        "trip": true,
+        "outcome": "completed",
+        "route": {
+          "path": [
+            0,
+            2
+          ],
+          "cost": 3,
+          "reachable": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "fewest_path": [
+            0,
+            2
+          ],
+          "fewest_cost": 3
+        },
+        "load": {
+          "ids": [
+            2,
+            3
+          ],
+          "weight": 20,
+          "value": 200
+        },
+        "windows": {
+          "ids": [
+            1,
+            2,
+            3,
+            7,
+            4,
+            8
+          ],
+          "count": 6,
+          "value": 219
+        },
+        "planning": {
+          "chain": {
+            "cost": 269874,
+            "tree": [
+              1,
+              [
+                [
+                  2,
+                  3
+                ],
+                4
+              ]
+            ],
+            "parenthesization": "(A1 x ((A2 x A3) x A4))",
+            "matrices": 4,
+            "shape": [
+              47,
+              65
+            ]
+          },
+          "drum": {
+            "length": 10,
+            "pieces": [
+              1,
+              3,
+              3,
+              3
+            ],
+            "value": 1016
+          }
+        },
+        "checks": {
+          "route": true,
+          "capacity": true,
+          "compatibility": true,
+          "chain": true,
+          "cuts": true
+        }
+      },
+      "baseline": {
+        "trip": true,
+        "outcome": "completed",
+        "route": {
+          "path": [
+            0,
+            2
+          ],
+          "cost": 3,
+          "reachable": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "fewest_path": [
+            0,
+            2
+          ],
+          "fewest_cost": 3
+        },
+        "load": {
+          "ids": [
+            1,
+            2
+          ],
+          "weight": 11,
+          "value": 111
+        },
+        "windows": {
+          "ids": [
+            1,
+            2,
+            3,
+            7,
+            4,
+            6
+          ],
+          "count": 6,
+          "value": 177
+        },
+        "planning": {
+          "chain": {
+            "cost": 467086,
+            "tree": [
+              [
+                [
+                  1,
+                  2
+                ],
+                3
+              ],
+              4
+            ],
+            "parenthesization": "(((A1 x A2) x A3) x A4)",
+            "matrices": 4,
+            "shape": [
+              47,
+              65
+            ]
+          },
+          "drum": {
+            "length": 10,
+            "pieces": [
+              3,
+              3,
+              3,
+              1
+            ],
+            "value": 1016
+          }
+        },
+        "checks": {
+          "route": true,
+          "capacity": true,
+          "compatibility": true,
+          "chain": true,
+          "cuts": true
+        }
+      },
+      "difference": {
+        "cargo_value_gain": 89,
+        "rescue_value_gain": 42,
+        "route_cost_saved": 0,
+        "matrix_cost_saved": 197212,
+        "drum_value_gain": 0
+      },
+      "radio_checks": {
+        "same_matches": true,
+        "same_edit_distance": true,
+        "same_payload_bits": true
+      }
+    },
+    {
+      "day": 6,
+      "event": "Flood",
+      "input": {
+        "day": 6,
+        "event": "Flood",
+        "target": 6,
+        "capacity": 20,
+        "crates": [
+          {
+            "case_id": "11-00",
+            "crate_id": 1,
+            "cat": 0,
+            "weight": 1,
+            "value": 11,
+            "expiry": 23,
+            "serial": 52639860
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 2,
+            "cat": 1,
+            "weight": 10,
+            "value": 100,
+            "expiry": 52,
+            "serial": 69359863
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 3,
+            "cat": 0,
+            "weight": 10,
+            "value": 100,
+            "expiry": 754,
+            "serial": 73506765
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 4,
+            "cat": 1,
+            "weight": 19,
+            "value": 10,
+            "expiry": 78,
+            "serial": 83615073
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 5,
+            "cat": 0,
+            "weight": 19,
+            "value": 10,
+            "expiry": 949,
+            "serial": 91478179
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 6,
+            "cat": 1,
+            "weight": 19,
+            "value": 10,
+            "expiry": 296,
+            "serial": 88544831
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 7,
+            "cat": 0,
+            "weight": 19,
+            "value": 10,
+            "expiry": 245,
+            "serial": 72140656
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 8,
+            "cat": 1,
+            "weight": 19,
+            "value": 10,
+            "expiry": 553,
+            "serial": 58290327
+          }
+        ],
+        "roads": [
+          {
+            "case_id": "11-00",
+            "road_no": 0,
+            "u": 0,
+            "v": 1,
+            "minutes": 60,
+            "cable": 52
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 1,
+            "u": 0,
+            "v": 2,
+            "minutes": 1,
+            "cable": 17
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 2,
+            "u": 0,
+            "v": 3,
+            "minutes": 1,
+            "cable": 71
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 3,
+            "u": 1,
+            "v": 2,
+            "minutes": 1,
+            "cable": 68
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 4,
+            "u": 2,
+            "v": 3,
+            "minutes": 1,
+            "cable": 39
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 5,
+            "u": 3,
+            "v": 4,
+            "minutes": 1,
+            "cable": 26
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 6,
+            "u": 4,
+            "v": 5,
+            "minutes": 1,
+            "cable": 57
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 7,
+            "u": 5,
+            "v": 6,
+            "minutes": 1,
+            "cable": 83
+          }
+        ],
+        "locations": [
+          {
+            "case_id": "11-00",
+            "loc_id": 0,
+            "type": "D",
+            "penalty": 0
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 1,
+            "type": "S",
+            "penalty": 4
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 2,
+            "type": "H",
+            "penalty": 2
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 3,
+            "type": "J",
+            "penalty": 2
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 4,
+            "type": "J",
+            "penalty": 1
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 5,
+            "type": "J",
+            "penalty": 6
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 6,
+            "type": "H",
+            "penalty": 1
+          }
+        ],
+        "blocked": [
+          3,
+          6,
+          7
+        ],
+        "unselected_events": [],
+        "pipeline_dims": [
+          {
+            "case_id": "11-00",
+            "idx": 0,
+            "dim": 47
+          },
+          {
+            "case_id": "11-00",
+            "idx": 1,
+            "dim": 22
+          },
+          {
+            "case_id": "11-00",
+            "idx": 2,
+            "dim": 33
+          },
+          {
+            "case_id": "11-00",
+            "idx": 3,
+            "dim": 94
+          },
+          {
+            "case_id": "11-00",
+            "idx": 4,
+            "dim": 65
+          }
+        ],
+        "drum_prices": [
+          {
+            "case_id": "11-00",
+            "length": 1,
+            "price": 20
+          },
+          {
+            "case_id": "11-00",
+            "length": 2,
+            "price": 21
+          },
+          {
+            "case_id": "11-00",
+            "length": 3,
+            "price": 332
+          },
+          {
+            "case_id": "11-00",
+            "length": 4,
+            "price": 348
+          },
+          {
+            "case_id": "11-00",
+            "length": 5,
+            "price": 19
+          },
+          {
+            "case_id": "11-00",
+            "length": 6,
+            "price": 301
+          },
+          {
+            "case_id": "11-00",
+            "length": 7,
+            "price": 139
+          },
+          {
+            "case_id": "11-00",
+            "length": 8,
+            "price": 74
+          },
+          {
+            "case_id": "11-00",
+            "length": 9,
+            "price": 246
+          },
+          {
+            "case_id": "11-00",
+            "length": 10,
+            "price": 63
+          }
+        ],
+        "windows": [
+          {
+            "case_id": "11-00",
+            "window_id": 1,
+            "start": 0,
+            "finish": 10,
+            "value": 89
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 2,
+            "start": 10,
+            "finish": 20,
+            "value": 23
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 3,
+            "start": 20,
+            "finish": 30,
+            "value": 11
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 5,
+            "start": 719,
+            "finish": 969,
+            "value": 52
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 6,
+            "start": 1250,
+            "finish": 1352,
+            "value": 34
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 7,
+            "start": 406,
+            "finish": 485,
+            "value": 3
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 8,
+            "start": 1253,
+            "finish": 1419,
+            "value": 76
+          }
+        ]
+      },
+      "primary": {
+        "trip": false,
+        "outcome": "skipped: unreachable destination",
+        "route": {
+          "path": [],
+          "cost": null,
+          "reachable": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "fewest_path": [],
+          "fewest_cost": null
+        },
+        "load": {
+          "ids": [],
+          "weight": 0,
+          "value": 0
+        },
+        "windows": {
+          "ids": [
+            1,
+            2,
+            3,
+            7,
+            5,
+            8
+          ],
+          "count": 6,
+          "value": 254
+        },
+        "planning": {
+          "chain": {
+            "cost": 269874,
+            "tree": [
+              1,
+              [
+                [
+                  2,
+                  3
+                ],
+                4
+              ]
+            ],
+            "parenthesization": "(A1 x ((A2 x A3) x A4))",
+            "matrices": 4,
+            "shape": [
+              47,
+              65
+            ]
+          },
+          "drum": {
+            "length": 10,
+            "pieces": [
+              1,
+              3,
+              3,
+              3
+            ],
+            "value": 1016
+          }
+        },
+        "checks": {
+          "route": true,
+          "capacity": true,
+          "compatibility": true,
+          "chain": true,
+          "cuts": true
+        }
+      },
+      "baseline": {
+        "trip": false,
+        "outcome": "skipped: unreachable destination",
+        "route": {
+          "path": [],
+          "cost": null,
+          "reachable": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "fewest_path": [],
+          "fewest_cost": null
+        },
+        "load": {
+          "ids": [],
+          "weight": 0,
+          "value": 0
+        },
+        "windows": {
+          "ids": [
+            1,
+            2,
+            3,
+            7,
+            5,
+            6
+          ],
+          "count": 6,
+          "value": 212
+        },
+        "planning": {
+          "chain": {
+            "cost": 467086,
+            "tree": [
+              [
+                [
+                  1,
+                  2
+                ],
+                3
+              ],
+              4
+            ],
+            "parenthesization": "(((A1 x A2) x A3) x A4)",
+            "matrices": 4,
+            "shape": [
+              47,
+              65
+            ]
+          },
+          "drum": {
+            "length": 10,
+            "pieces": [
+              3,
+              3,
+              3,
+              1
+            ],
+            "value": 1016
+          }
+        },
+        "checks": {
+          "route": true,
+          "capacity": true,
+          "compatibility": true,
+          "chain": true,
+          "cuts": true
+        }
+      },
+      "difference": {
+        "cargo_value_gain": 0,
+        "rescue_value_gain": 42,
+        "route_cost_saved": null,
+        "matrix_cost_saved": 197212,
+        "drum_value_gain": 0
+      },
+      "radio_checks": {
+        "same_matches": true,
+        "same_edit_distance": true,
+        "same_payload_bits": true
+      }
+    },
+    {
+      "day": 7,
+      "event": "Evacuation",
+      "input": {
+        "day": 7,
+        "event": "Evacuation",
+        "target": 1,
+        "capacity": 20,
+        "crates": [
+          {
+            "case_id": "11-00",
+            "crate_id": 1,
+            "cat": 0,
+            "weight": 1,
+            "value": 11,
+            "expiry": 23,
+            "serial": 52639860
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 2,
+            "cat": 1,
+            "weight": 10,
+            "value": 100,
+            "expiry": 52,
+            "serial": 69359863
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 3,
+            "cat": 0,
+            "weight": 10,
+            "value": 100,
+            "expiry": 754,
+            "serial": 73506765
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 4,
+            "cat": 1,
+            "weight": 19,
+            "value": 10,
+            "expiry": 78,
+            "serial": 83615073
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 5,
+            "cat": 0,
+            "weight": 19,
+            "value": 10,
+            "expiry": 949,
+            "serial": 91478179
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 6,
+            "cat": 1,
+            "weight": 19,
+            "value": 10,
+            "expiry": 296,
+            "serial": 88544831
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 7,
+            "cat": 0,
+            "weight": 19,
+            "value": 10,
+            "expiry": 245,
+            "serial": 72140656
+          },
+          {
+            "case_id": "11-00",
+            "crate_id": 8,
+            "cat": 1,
+            "weight": 19,
+            "value": 10,
+            "expiry": 553,
+            "serial": 58290327
+          }
+        ],
+        "roads": [
+          {
+            "case_id": "11-00",
+            "road_no": 0,
+            "u": 0,
+            "v": 1,
+            "minutes": 60,
+            "cable": 52
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 1,
+            "u": 0,
+            "v": 2,
+            "minutes": 1,
+            "cable": 17
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 2,
+            "u": 0,
+            "v": 3,
+            "minutes": 1,
+            "cable": 71
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 3,
+            "u": 1,
+            "v": 2,
+            "minutes": 1,
+            "cable": 68
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 4,
+            "u": 2,
+            "v": 3,
+            "minutes": 1,
+            "cable": 39
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 5,
+            "u": 3,
+            "v": 4,
+            "minutes": 1,
+            "cable": 26
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 6,
+            "u": 4,
+            "v": 5,
+            "minutes": 1,
+            "cable": 57
+          },
+          {
+            "case_id": "11-00",
+            "road_no": 7,
+            "u": 5,
+            "v": 6,
+            "minutes": 1,
+            "cable": 83
+          }
+        ],
+        "locations": [
+          {
+            "case_id": "11-00",
+            "loc_id": 0,
+            "type": "D",
+            "penalty": 0
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 1,
+            "type": "S",
+            "penalty": 4
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 2,
+            "type": "H",
+            "penalty": 2
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 3,
+            "type": "J",
+            "penalty": 2
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 4,
+            "type": "J",
+            "penalty": 1
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 5,
+            "type": "J",
+            "penalty": 6
+          },
+          {
+            "case_id": "11-00",
+            "loc_id": 6,
+            "type": "H",
+            "penalty": 1
+          }
+        ],
+        "blocked": [
+          3,
+          6,
+          7
+        ],
+        "unselected_events": [],
+        "pipeline_dims": [
+          {
+            "case_id": "11-00",
+            "idx": 0,
+            "dim": 47
+          },
+          {
+            "case_id": "11-00",
+            "idx": 1,
+            "dim": 22
+          },
+          {
+            "case_id": "11-00",
+            "idx": 2,
+            "dim": 33
+          },
+          {
+            "case_id": "11-00",
+            "idx": 3,
+            "dim": 94
+          },
+          {
+            "case_id": "11-00",
+            "idx": 4,
+            "dim": 65
+          }
+        ],
+        "drum_prices": [
+          {
+            "case_id": "11-00",
+            "length": 1,
+            "price": 20
+          },
+          {
+            "case_id": "11-00",
+            "length": 2,
+            "price": 21
+          },
+          {
+            "case_id": "11-00",
+            "length": 3,
+            "price": 332
+          },
+          {
+            "case_id": "11-00",
+            "length": 4,
+            "price": 348
+          },
+          {
+            "case_id": "11-00",
+            "length": 5,
+            "price": 19
+          },
+          {
+            "case_id": "11-00",
+            "length": 6,
+            "price": 301
+          },
+          {
+            "case_id": "11-00",
+            "length": 7,
+            "price": 139
+          },
+          {
+            "case_id": "11-00",
+            "length": 8,
+            "price": 74
+          },
+          {
+            "case_id": "11-00",
+            "length": 9,
+            "price": 246
+          },
+          {
+            "case_id": "11-00",
+            "length": 10,
+            "price": 63
+          }
+        ],
+        "windows": [
+          {
+            "case_id": "11-00",
+            "window_id": 1,
+            "start": 0,
+            "finish": 10,
+            "value": 89
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 2,
+            "start": 10,
+            "finish": 20,
+            "value": 23
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 4,
+            "start": 958,
+            "finish": 1029,
+            "value": 17
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 5,
+            "start": 719,
+            "finish": 969,
+            "value": 52
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 6,
+            "start": 1250,
+            "finish": 1352,
+            "value": 34
+          },
+          {
+            "case_id": "11-00",
+            "window_id": 7,
+            "start": 406,
+            "finish": 485,
+            "value": 3
+          }
+        ]
+      },
+      "primary": {
+        "trip": true,
+        "outcome": "completed",
+        "route": {
+          "path": [
+            0,
+            1
+          ],
+          "cost": 64,
+          "reachable": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "fewest_path": [
+            0,
+            1
+          ],
+          "fewest_cost": 64
+        },
+        "load": {
+          "ids": [],
+          "weight": 0,
+          "value": 0
+        },
+        "windows": {
+          "ids": [
+            1,
+            2,
+            7,
+            5,
+            6
+          ],
+          "count": 5,
+          "value": 201
+        },
+        "planning": {
+          "chain": {
+            "cost": 269874,
+            "tree": [
+              1,
+              [
+                [
+                  2,
+                  3
+                ],
+                4
+              ]
+            ],
+            "parenthesization": "(A1 x ((A2 x A3) x A4))",
+            "matrices": 4,
+            "shape": [
+              47,
+              65
+            ]
+          },
+          "drum": {
+            "length": 10,
+            "pieces": [
+              1,
+              3,
+              3,
+              3
+            ],
+            "value": 1016
+          }
+        },
+        "checks": {
+          "route": true,
+          "capacity": true,
+          "compatibility": true,
+          "chain": true,
+          "cuts": true
+        }
+      },
+      "baseline": {
+        "trip": true,
+        "outcome": "completed",
+        "route": {
+          "path": [
+            0,
+            1
+          ],
+          "cost": 64,
+          "reachable": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "fewest_path": [
+            0,
+            1
+          ],
+          "fewest_cost": 64
+        },
+        "load": {
+          "ids": [],
+          "weight": 0,
+          "value": 0
+        },
+        "windows": {
+          "ids": [
+            1,
+            2,
+            7,
+            5,
+            6
+          ],
+          "count": 5,
+          "value": 201
+        },
+        "planning": {
+          "chain": {
+            "cost": 467086,
+            "tree": [
+              [
+                [
+                  1,
+                  2
+                ],
+                3
+              ],
+              4
+            ],
+            "parenthesization": "(((A1 x A2) x A3) x A4)",
+            "matrices": 4,
+            "shape": [
+              47,
+              65
+            ]
+          },
+          "drum": {
+            "length": 10,
+            "pieces": [
+              3,
+              3,
+              3,
+              1
+            ],
+            "value": 1016
+          }
+        },
+        "checks": {
+          "route": true,
+          "capacity": true,
+          "compatibility": true,
+          "chain": true,
+          "cuts": true
+        }
+      },
+      "difference": {
+        "cargo_value_gain": 0,
+        "rescue_value_gain": 0,
+        "route_cost_saved": 0,
+        "matrix_cost_saved": 197212,
+        "drum_value_gain": 0
+      },
+      "radio_checks": {
+        "same_matches": true,
+        "same_edit_distance": true,
+        "same_payload_bits": true
+      }
+    }
+  ],
+  "selected_modules": [
+    "A",
+    "B",
+    "C",
+    "E",
+    "G"
+  ],
+  "radio_primary": {
+    "matches": {
+      "0": [
+        0
+      ],
+      "1": [
+        3
+      ],
+      "2": [
+        8
+      ],
+      "3": [
+        20
+      ],
+      "4": [
+        40
+      ],
+      "5": []
+    },
+    "edit": {
+      "distance": 3,
+      "script": [
+        [
+          "keep",
+          "Z"
+        ],
+        [
+          "keep",
+          "K"
+        ],
+        [
+          "keep",
+          "U"
+        ],
+        [
+          "keep",
+          "V"
+        ],
+        [
+          "keep",
+          "H"
+        ],
+        [
+          "replace",
+          "S"
+        ],
+        [
+          "keep",
+          "B"
+        ],
+        [
+          "keep",
+          "Y"
+        ],
+        [
+          "keep",
+          "_"
+        ],
+        [
+          "replace",
+          "Q"
+        ],
+        [
+          "keep",
+          "K"
+        ],
+        [
+          "keep",
+          "F"
+        ],
+        [
+          "replace",
+          "T"
+        ],
+        [
+          "keep",
+          "0"
+        ],
+        [
+          "keep",
+          "8"
+        ],
+        [
+          "keep",
+          "-"
+        ],
+        [
+          "keep",
+          "P"
+        ],
+        [
+          "keep",
+          "6"
+        ],
+        [
+          "keep",
+          "B"
+        ]
+      ]
+    },
+    "compression": {
+      "codes": {
+        "-": "00000",
+        "9": "00001",
+        "J": "00010",
+        "V": "00011",
+        "Y": "00100",
+        "4": "001010",
+        "S": "001011",
+        "A": "00110",
+        "C": "00111",
+        "F": "01000",
+        "L": "01001",
+        "R": "01010",
+        "T": "01011",
+        "1": "01100",
+        "6": "01101",
+        "I": "01110",
+        "M": "01111",
+        "_": "10000",
+        "0": "100010",
+        "W": "100011",
+        "G": "10010",
+        "2": "10011",
+        "U": "10100",
+        "5": "10101",
+        "7": "101100",
+        "N": "101101",
+        "B": "10111",
+        "D": "11000",
+        "E": "11001",
+        "Q": "11010",
+        "X": "11011",
+        "H": "111000",
+        "O": "111001",
+        "K": "11101",
+        "3": "11110",
+        "8": "111110",
+        "P": "111111"
+      },
+      "bits": 2330,
+      "encoded": "11011100010111000100110000011111110011110011000001011111001001101010111111011011100100100110101110111101110101111100100110111110001010101001011011011100000100100011100001011101000010100100000110011000000110001110100110100000111111111110101010101101110100000100000011110111101001101101001100001001011100001111111010100010100100011100001111010110000111010101001011111011000011100111110101001010000111111000110101110101100110001101111000001110111010101011001110011111000111101101011111111001000110001011000100011110000101101111101101001011011110001010111101101111101000000001100010101101111000001100100010011111000111111001011101011110111111101101010011110101111100110101000010011001111000111111110011101100100000100111110100110111111001001001011001110001011000001010100111011011111100101001110100111100110110101000001010000110101010101011001000000100101111100110111000000100101011010101010100010000011101011100100111100111011011110100000101101100111110110100001100101111010010101011000011010010001100101111011111001111000100110010011100011101111110010001111110110110101110000111110010011000100111001100111011111110111100011100001100011110111100100110010010101110110100100000011100001000100100110101101100100101110011010101111000000011111111010111001010111101000001011011110010010000101000111101010101011001010100101001110001100010000110001011010100101110100010111100010000011110110000110111111110000101100110111011101000010010101110111101110001010111001010101000110110100111110100010100011100100101001001100000101111000100001010110000000110001101111010010100110110010111100011011101101101010111000110010110100010001011000111111000011111100110101010001011011110110111101000100001111101100101000111101001110000010011101000111101010111101001010011010110011111100010000011100110001111111000011101011000001100111010101110001101001100101111000011111111111001110011101010110000101101000011110000011011110110110010110101110111101110001010110001011001000100110101000000101011001001010011001011110111100010101010110010111111101110111110111111000101110010100111001011100111110001010001111010011001011101100001100001111001001001011110100010001110010110000110010101001100000011100110111010110101100111101100010101100110110111000111011001111101000000011001000010011001111011100111110100001001110011101100101111100011111000100001010100100111100111",
+      "length": 450
+    }
+  },
+  "radio_baseline": {
+    "matches": {
+      "0": [
+        0
+      ],
+      "1": [
+        3
+      ],
+      "2": [
+        8
+      ],
+      "3": [
+        20
+      ],
+      "4": [
+        40
+      ],
+      "5": []
+    },
+    "edit": {
+      "distance": 3,
+      "script": [
+        [
+          "keep",
+          "Z"
+        ],
+        [
+          "keep",
+          "K"
+        ],
+        [
+          "keep",
+          "U"
+        ],
+        [
+          "keep",
+          "V"
+        ],
+        [
+          "keep",
+          "H"
+        ],
+        [
+          "replace",
+          "S"
+        ],
+        [
+          "keep",
+          "B"
+        ],
+        [
+          "keep",
+          "Y"
+        ],
+        [
+          "keep",
+          "_"
+        ],
+        [
+          "replace",
+          "Q"
+        ],
+        [
+          "keep",
+          "K"
+        ],
+        [
+          "keep",
+          "F"
+        ],
+        [
+          "replace",
+          "T"
+        ],
+        [
+          "keep",
+          "0"
+        ],
+        [
+          "keep",
+          "8"
+        ],
+        [
+          "keep",
+          "-"
+        ],
+        [
+          "keep",
+          "P"
+        ],
+        [
+          "keep",
+          "6"
+        ],
+        [
+          "keep",
+          "B"
+        ]
+      ]
+    },
+    "compression": {
+      "codes": {
+        "-": "00000",
+        "9": "00001",
+        "J": "00010",
+        "V": "00011",
+        "Y": "00100",
+        "4": "001010",
+        "S": "001011",
+        "A": "00110",
+        "C": "00111",
+        "F": "01000",
+        "L": "01001",
+        "R": "01010",
+        "T": "01011",
+        "1": "01100",
+        "6": "01101",
+        "I": "01110",
+        "M": "01111",
+        "_": "10000",
+        "0": "100010",
+        "W": "100011",
+        "G": "10010",
+        "2": "10011",
+        "U": "10100",
+        "5": "10101",
+        "7": "101100",
+        "N": "101101",
+        "B": "10111",
+        "D": "11000",
+        "E": "11001",
+        "Q": "11010",
+        "X": "11011",
+        "H": "111000",
+        "O": "111001",
+        "K": "11101",
+        "3": "11110",
+        "8": "111110",
+        "P": "111111"
+      },
+      "bits": 2330,
+      "encoded": "11011100010111000100110000011111110011110011000001011111001001101010111111011011100100100110101110111101110101111100100110111110001010101001011011011100000100100011100001011101000010100100000110011000000110001110100110100000111111111110101010101101110100000100000011110111101001101101001100001001011100001111111010100010100100011100001111010110000111010101001011111011000011100111110101001010000111111000110101110101100110001101111000001110111010101011001110011111000111101101011111111001000110001011000100011110000101101111101101001011011110001010111101101111101000000001100010101101111000001100100010011111000111111001011101011110111111101101010011110101111100110101000010011001111000111111110011101100100000100111110100110111111001001001011001110001011000001010100111011011111100101001110100111100110110101000001010000110101010101011001000000100101111100110111000000100101011010101010100010000011101011100100111100111011011110100000101101100111110110100001100101111010010101011000011010010001100101111011111001111000100110010011100011101111110010001111110110110101110000111110010011000100111001100111011111110111100011100001100011110111100100110010010101110110100100000011100001000100100110101101100100101110011010101111000000011111111010111001010111101000001011011110010010000101000111101010101011001010100101001110001100010000110001011010100101110100010111100010000011110110000110111111110000101100110111011101000010010101110111101110001010111001010101000110110100111110100010100011100100101001001100000101111000100001010110000000110001101111010010100110110010111100011011101101101010111000110010110100010001011000111111000011111100110101010001011011110110111101000100001111101100101000111101001110000010011101000111101010111101001010011010110011111100010000011100110001111111000011101011000001100111010101110001101001100101111000011111111111001110011101010110000101101000011110000011011110110110010110101110111101110001010110001011001000100110101000000101011001001010011001011110111100010101010110010111111101110111110111111000101110010100111001011100111110001010001111010011001011101100001100001111001001001011110100010001110010110000110010101001100000011100110111010110101100111101100010101100110110111000111011001111101000000011001000010011001111011100111110100001001110011101100101111100011111000100001010100100111100111",
+      "length": 450
+    }
+  },
+  "planning_primary": {
+    "chain": {
+      "cost": 269874,
+      "tree": [
+        1,
+        [
+          [
+            2,
+            3
+          ],
+          4
+        ]
+      ],
+      "parenthesization": "(A1 x ((A2 x A3) x A4))",
+      "matrices": 4,
+      "shape": [
+        47,
+        65
+      ]
+    },
+    "drum": {
+      "length": 10,
+      "pieces": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "value": 1016
+    }
+  },
+  "planning_baseline": {
+    "chain": {
+      "cost": 467086,
+      "tree": [
+        [
+          [
+            1,
+            2
+          ],
+          3
+        ],
+        4
+      ],
+      "parenthesization": "(((A1 x A2) x A3) x A4)",
+      "matrices": 4,
+      "shape": [
+        47,
+        65
+      ]
+    },
+    "drum": {
+      "length": 10,
+      "pieces": [
+        3,
+        3,
+        3,
+        1
+      ],
+      "value": 1016
+    }
+  }
+}

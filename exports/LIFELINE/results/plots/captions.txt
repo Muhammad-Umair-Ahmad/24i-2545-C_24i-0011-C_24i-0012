@@ -1,0 +1,17 @@
+Figure 1. cargo: median of five runs after one discarded warm-up. Time bars show half the interquartile range; they are dispersion markers, not confidence intervals. Memory is a separate tracemalloc peak beyond the prebuilt input.
+
+Figure 2. routes: median of five runs after one discarded warm-up. Time bars show half the interquartile range; they are dispersion markers, not confidence intervals. Memory is a separate tracemalloc peak beyond the prebuilt input.
+
+Figure 3. windows: median of five runs after one discarded warm-up. Time bars show half the interquartile range; they are dispersion markers, not confidence intervals. Memory is a separate tracemalloc peak beyond the prebuilt input.
+
+Figure 4. search: median of five runs after one discarded warm-up. Time bars show half the interquartile range; they are dispersion markers, not confidence intervals. Memory is a separate tracemalloc peak beyond the prebuilt input.
+
+Figure 5. near_miss: median of five runs after one discarded warm-up. Time bars show half the interquartile range; they are dispersion markers, not confidence intervals. Memory is a separate tracemalloc peak beyond the prebuilt input.
+
+Figure 6. edit: median of five runs after one discarded warm-up. Time bars show half the interquartile range; they are dispersion markers, not confidence intervals. Memory is a separate tracemalloc peak beyond the prebuilt input.
+
+Figure 7. compression: median of five runs after one discarded warm-up. Time bars show half the interquartile range; they are dispersion markers, not confidence intervals. Memory is a separate tracemalloc peak beyond the prebuilt input.
+
+Figure 8. chain: median of five runs after one discarded warm-up. Time bars show half the interquartile range; they are dispersion markers, not confidence intervals. Memory is a separate tracemalloc peak beyond the prebuilt input.
+
+Figure 9. cuts: median of five runs after one discarded warm-up. Time bars show half the interquartile range; they are dispersion markers, not confidence intervals. Memory is a separate tracemalloc peak beyond the prebuilt input.

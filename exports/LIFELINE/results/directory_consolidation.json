@@ -1,0 +1,21 @@
+{
+  "layout": "single project root; no nested Phase 2 source directory",
+  "checks": {
+    "algorithm_tests": 31,
+    "api_tests": 9,
+    "frontend_tests": 19,
+    "frontend_build": "passed",
+    "workbook_cases_validated": 50,
+    "invalid_workbooks_rejected": 10,
+    "fault_injections_detected": 4,
+    "campaigns_completed": 5,
+    "days_per_campaign": 7,
+    "local_dashboard_http": 200,
+    "local_api_health_http": 200,
+    "local_api_catalog_cases": 50,
+    "local_api_sample_days": 7
+  },
+  "preserved_original_workbook": "data/iteration1/submitted_cases.xlsx",
+  "legacy_source_backup": "exports/pre-consolidation-legacy-source.zip",
+  "commit_plan": "docs/WORK_SPLIT_AND_COMMIT_PLAN.txt"
+}

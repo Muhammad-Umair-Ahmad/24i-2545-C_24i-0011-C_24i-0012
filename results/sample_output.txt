@@ -1,0 +1,74 @@
+LIFELINE seven-day campaign | case 11-00 | A B C E G
+Day Event               Trip    Route   Cargo  Rescue  Cargo gain  Route saved
+  1 Normal              True        8     200     254          89           56
+  2 Storm               True        4     200     201          89            0
+  3 Food shortage       False    None       0     228           0         None
+  4 Dangerous area      True       68     200     165          89            0
+  5 Medical emergency   True        3     200     219          89            0
+  6 Flood               False    None       0     254           0         None
+  7 Evacuation          True       64       0     201           0            0
+Radio: 6 phrases, edit distance 3, payload 2330 bits
+G chain: 269874 scalar multiplications; left-fold baseline 467086
+G drum: length 10, value 1016; ratio baseline 1016
+Calendar alarm arrivals are recorded as metadata; no alarm dispatcher is selected.
+
+
+LIFELINE seven-day campaign | case 11-04 | A B C E G
+Day Event               Trip    Route   Cargo  Rescue  Cargo gain  Route saved
+  1 Normal              True        4     200     285          89           56
+  2 Storm               True        4     200     256          89            0
+  3 Food shortage       True       68     200     175          78            0
+  4 Dangerous area      True        6     200     206          89           54
+  5 Medical emergency   True        3     400     242          89            0
+  6 Flood               False    None       0     285           0         None
+  7 Evacuation          False    None       0     256           0         None
+Radio: 6 phrases, edit distance 3, payload 2394 bits
+G chain: 223548 scalar multiplications; left-fold baseline 342095
+G drum: length 9, value 1017; ratio baseline 1017
+Calendar alarm arrivals are recorded as metadata; no alarm dispatcher is selected.
+
+
+LIFELINE seven-day campaign | case 11-20 | A B C E G
+Day Event               Trip    Route   Cargo  Rescue  Cargo gain  Route saved
+  1 Normal              True       24    7724     189           0            0
+  2 Storm               True      101    8959     147           4            0
+  3 Food shortage       True        6    9581     178           4            0
+  4 Dangerous area      True       24    7724     153           0            0
+  5 Medical emergency   True       68   11574     189           0            0
+  6 Flood               True        6    7724     189           0            0
+  7 Evacuation          True       24       0     147           0            0
+Radio: 6 phrases, edit distance 3, payload 21455 bits
+G chain: 1049503 scalar multiplications; left-fold baseline 4729888
+G drum: length 178, value 28964; ratio baseline 28964
+Calendar alarm arrivals are recorded as metadata; no alarm dispatcher is selected.
+
+
+LIFELINE seven-day campaign | case 11-40 | A B C E G
+Day Event               Trip    Route   Cargo  Rescue  Cargo gain  Route saved
+  1 Normal              True       42   53823    2882           4            0
+  2 Storm               False    None       0    2864           0         None
+  3 Food shortage       True       92   65153    2808           5            0
+  4 Dangerous area      True       48   53823    2930           4            0
+  5 Medical emergency   False    None       0    3059           0         None
+  6 Flood               False    None       0    2882           0         None
+  7 Evacuation          False    None       0    2864           0         None
+Radio: 6 phrases, edit distance 3, payload 312147 bits
+G chain: 1093230 scalar multiplications; left-fold baseline 53136666
+G drum: length 1713, value 180252; ratio baseline 180252
+Calendar alarm arrivals are recorded as metadata; no alarm dispatcher is selected.
+
+
+LIFELINE seven-day campaign | case 11-47 | A B C E G
+Day Event               Trip    Route   Cargo  Rescue  Cargo gain  Route saved
+  1 Normal              True       11     200    2922          89            0
+  2 Storm               True       49     200    2962          89            0
+  3 Food shortage       True       66     200    3042          89            0
+  4 Dangerous area      True       13     200    2954          89            0
+  5 Medical emergency   True       33     200    3116          67            0
+  6 Flood               True       66     200    2922          89            0
+  7 Evacuation          True       11       0    2962           0            0
+Radio: 6 phrases, edit distance 3, payload 319127 bits
+G chain: 1247774 scalar multiplications; left-fold baseline 45901725
+G drum: length 1331, value 162208; ratio baseline 162208
+Calendar alarm arrivals are recorded as metadata; no alarm dispatcher is selected.
+

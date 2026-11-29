@@ -1,0 +1,182 @@
+Verified ./run.sh --full for selected modules A B C E G.
+
+[1/5] Generating 50 cases with seed 11 and independent module random streams.
+Created data/iteration1/cases.xlsx: 50 cases, 20 sheets.
+[2/5] Validating V1-V8 and checking all ten deliberately damaged workbooks.
+PASS: all 50 saved cases satisfy all implemented V1-V8 checks.
+[3/5] Running unit, reference and campaign integration tests.
+
+----------------------------------------------------------------------
+Ran 31 tests in 9.592s
+
+OK
+[4/5] Running four isolated source fault injections.
+touching-boundary: DETECTED
+missing-weight-validation: DETECTED
+wrong-matrix-dimension: DETECTED
+exclude-full-length-cut: DETECTED
+[5/5] Running seven days on five cases, including an L case and a trap.
+LIFELINE seven-day campaign | case 11-00 | A B C E G
+Day Event               Trip    Route   Cargo  Rescue  Cargo gain  Route saved
+  1 Normal              True        8     200     254          89           56
+  2 Storm               True        4     200     201          89            0
+  3 Food shortage       False    None       0     228           0         None
+  4 Dangerous area      True       68     200     165          89            0
+  5 Medical emergency   True        3     200     219          89            0
+  6 Flood               False    None       0     254           0         None
+  7 Evacuation          True       64       0     201           0            0
+Radio: 6 phrases, edit distance 3, payload 2330 bits
+G chain: 269874 scalar multiplications; left-fold baseline 467086
+G drum: length 10, value 1016; ratio baseline 1016
+Calendar alarm arrivals are recorded as metadata; no alarm dispatcher is selected.
+
+LIFELINE seven-day campaign | case 11-04 | A B C E G
+Day Event               Trip    Route   Cargo  Rescue  Cargo gain  Route saved
+  1 Normal              True        4     200     285          89           56
+  2 Storm               True        4     200     256          89            0
+  3 Food shortage       True       68     200     175          78            0
+  4 Dangerous area      True        6     200     206          89           54
+  5 Medical emergency   True        3     400     242          89            0
+  6 Flood               False    None       0     285           0         None
+  7 Evacuation          False    None       0     256           0         None
+Radio: 6 phrases, edit distance 3, payload 2394 bits
+G chain: 223548 scalar multiplications; left-fold baseline 342095
+G drum: length 9, value 1017; ratio baseline 1017
+Calendar alarm arrivals are recorded as metadata; no alarm dispatcher is selected.
+
+LIFELINE seven-day campaign | case 11-20 | A B C E G
+Day Event               Trip    Route   Cargo  Rescue  Cargo gain  Route saved
+  1 Normal              True       24    7724     189           0            0
+  2 Storm               True      101    8959     147           4            0
+  3 Food shortage       True        6    9581     178           4            0
+  4 Dangerous area      True       24    7724     153           0            0
+  5 Medical emergency   True       68   11574     189           0            0
+  6 Flood               True        6    7724     189           0            0
+  7 Evacuation          True       24       0     147           0            0
+Radio: 6 phrases, edit distance 3, payload 21455 bits
+G chain: 1049503 scalar multiplications; left-fold baseline 4729888
+G drum: length 178, value 28964; ratio baseline 28964
+Calendar alarm arrivals are recorded as metadata; no alarm dispatcher is selected.
+
+LIFELINE seven-day campaign | case 11-40 | A B C E G
+Day Event               Trip    Route   Cargo  Rescue  Cargo gain  Route saved
+  1 Normal              True       42   53823    2882           4            0
+  2 Storm               False    None       0    2864           0         None
+  3 Food shortage       True       92   65153    2808           5            0
+  4 Dangerous area      True       48   53823    2930           4            0
+  5 Medical emergency   False    None       0    3059           0         None
+  6 Flood               False    None       0    2882           0         None
+  7 Evacuation          False    None       0    2864           0         None
+Radio: 6 phrases, edit distance 3, payload 312147 bits
+G chain: 1093230 scalar multiplications; left-fold baseline 53136666
+G drum: length 1713, value 180252; ratio baseline 180252
+Calendar alarm arrivals are recorded as metadata; no alarm dispatcher is selected.
+
+LIFELINE seven-day campaign | case 11-47 | A B C E G
+Day Event               Trip    Route   Cargo  Rescue  Cargo gain  Route saved
+  1 Normal              True       11     200    2922          89            0
+  2 Storm               True       49     200    2962          89            0
+  3 Food shortage       True       66     200    3042          89            0
+  4 Dangerous area      True       13     200    2954          89            0
+  5 Medical emergency   True       33     200    3116          67            0
+  6 Flood               True       66     200    2922          89            0
+  7 Evacuation          True       11       0    2962           0            0
+Radio: 6 phrases, edit distance 3, payload 319127 bits
+G chain: 1247774 scalar multiplications; left-fold baseline 45901725
+G drum: length 1331, value 162208; ratio baseline 162208
+Calendar alarm arrivals are recorded as metadata; no alarm dispatcher is selected.
+
+[Experiments] Writing predictions before the new round: results
+This automatic run does not create a pre-run prediction commit.
+cargo: Lifeline Exact Load, size=16
+cargo: Lifeline Ratio Load, size=16
+cargo: Lifeline Exact Load, size=32
+cargo: Lifeline Ratio Load, size=32
+cargo: Lifeline Exact Load, size=64
+cargo: Lifeline Ratio Load, size=64
+cargo: Lifeline Exact Load, size=128
+cargo: Lifeline Ratio Load, size=128
+cargo: Lifeline Exact Load, size=256
+cargo: Lifeline Ratio Load, size=256
+routes: Lifeline Dijkstra Route, size=32
+routes: Lifeline Level Route, size=32
+routes: Lifeline Dijkstra Route, size=64
+routes: Lifeline Level Route, size=64
+routes: Lifeline Dijkstra Route, size=128
+routes: Lifeline Level Route, size=128
+routes: Lifeline Dijkstra Route, size=256
+routes: Lifeline Level Route, size=256
+routes: Lifeline Dijkstra Route, size=512
+routes: Lifeline Level Route, size=512
+windows: Lifeline Weighted Windows, size=64
+windows: Lifeline Finish Windows, size=64
+windows: Lifeline Weighted Windows, size=128
+windows: Lifeline Finish Windows, size=128
+windows: Lifeline Weighted Windows, size=256
+windows: Lifeline Finish Windows, size=256
+windows: Lifeline Weighted Windows, size=512
+windows: Lifeline Finish Windows, size=512
+windows: Lifeline Weighted Windows, size=1024
+windows: Lifeline Finish Windows, size=1024
+search: Lifeline KMP Radio, size=256
+search: Lifeline Naive Radio, size=256
+near_miss: Lifeline KMP Radio, size=256
+near_miss: Lifeline Naive Radio, size=256
+search: Lifeline KMP Radio, size=512
+search: Lifeline Naive Radio, size=512
+near_miss: Lifeline KMP Radio, size=512
+near_miss: Lifeline Naive Radio, size=512
+search: Lifeline KMP Radio, size=1024
+search: Lifeline Naive Radio, size=1024
+near_miss: Lifeline KMP Radio, size=1024
+near_miss: Lifeline Naive Radio, size=1024
+search: Lifeline KMP Radio, size=2048
+search: Lifeline Naive Radio, size=2048
+near_miss: Lifeline KMP Radio, size=2048
+near_miss: Lifeline Naive Radio, size=2048
+search: Lifeline KMP Radio, size=4096
+search: Lifeline Naive Radio, size=4096
+near_miss: Lifeline KMP Radio, size=4096
+near_miss: Lifeline Naive Radio, size=4096
+edit: Lifeline Compact Edit, size=16
+edit: Lifeline Matrix Edit, size=16
+edit: Lifeline Compact Edit, size=32
+edit: Lifeline Matrix Edit, size=32
+edit: Lifeline Compact Edit, size=64
+edit: Lifeline Matrix Edit, size=64
+edit: Lifeline Compact Edit, size=128
+edit: Lifeline Matrix Edit, size=128
+edit: Lifeline Compact Edit, size=256
+edit: Lifeline Matrix Edit, size=256
+compression: Lifeline Heap Huffman, size=512
+compression: Lifeline Scan Huffman, size=512
+compression: Lifeline Heap Huffman, size=1024
+compression: Lifeline Scan Huffman, size=1024
+compression: Lifeline Heap Huffman, size=2048
+compression: Lifeline Scan Huffman, size=2048
+compression: Lifeline Heap Huffman, size=4096
+compression: Lifeline Scan Huffman, size=4096
+compression: Lifeline Heap Huffman, size=8192
+compression: Lifeline Scan Huffman, size=8192
+chain: Lifeline Chain DP, size=8
+chain: Lifeline Left Fold, size=8
+chain: Lifeline Chain DP, size=16
+chain: Lifeline Left Fold, size=16
+chain: Lifeline Chain DP, size=32
+chain: Lifeline Left Fold, size=32
+chain: Lifeline Chain DP, size=64
+chain: Lifeline Left Fold, size=64
+chain: Lifeline Chain DP, size=128
+chain: Lifeline Left Fold, size=128
+cuts: Lifeline Cut DP, size=16
+cuts: Lifeline Ratio Cuts, size=16
+cuts: Lifeline Cut DP, size=32
+cuts: Lifeline Ratio Cuts, size=32
+cuts: Lifeline Cut DP, size=64
+cuts: Lifeline Ratio Cuts, size=64
+cuts: Lifeline Cut DP, size=128
+cuts: Lifeline Ratio Cuts, size=128
+cuts: Lifeline Cut DP, size=256
+cuts: Lifeline Ratio Cuts, size=256
+Matplotlib is building the font cache; this may take a moment.
+LIFELINE finished successfully. See data/iteration1/ and results/campaigns/.

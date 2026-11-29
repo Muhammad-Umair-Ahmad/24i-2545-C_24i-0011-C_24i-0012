@@ -1,0 +1,50 @@
+LIFELINE — GROUP 11
+==================
+
+Unified project: Phase 1 + Phase 2 + dashboard
+Selected modules: A, B, C, E, G
+
+1. Muhammad Umair Ahmad
+   Student ID: 24i-2545
+   Phase 1: A inventory and G planning dataset work and associated claims.
+   Phase 2: A inventory optimization; G matrix-chain multiplication and
+            whole-drum cutting, including comparison algorithms and tests.
+   Integration: shared engine contracts, loading, campaign orchestration
+                and application launch scripts.
+   Interface: all FastAPI backend, React frontend, editable scenario data,
+              3D visualization, responsive layouts, music and sound controls.
+   Status: interface refinement is ongoing; final interface integration
+           and submission polish remain assigned to Umair.
+   Planned commits: 7 work commits + 1 final interface commit.
+
+2. Najam ul Saqib
+   Student ID: 24i-0011
+   Phase 1: B network generation, locations, roads, closure waves and
+            generator/workbook assembly.
+   Phase 2: B weighted routing, Dijkstra, BFS reachability and baseline,
+            path reconstruction, routing tests and routing evaluation.
+   Planned commits: 7 work commits.
+
+3. Khadija Usman
+   Student ID: 24i-0012
+   Phase 1: C rescue-window and E radio data generation; workbook
+            validation, rejection cases and validation reporting.
+   Phase 2: C weighted scheduling and its baseline; E KMP/naive matching,
+            edit distance/scripts and Huffman coding; associated tests.
+   Coordination: evaluation evidence, plots and consolidation of each
+                 member's actual report explanations.
+   Planned commits: 7 work commits.
+
+Contribution status
+-------------------
+The responsibilities above are the agreed future work/review plan, not a
+retrospective claim that each member wrote the existing implementation.
+Record actual contributions and retain the original author's credit.
+Each member commits their own completed changes with their own account.
+
+Detailed numbered work, staging, commit and push instructions:
+  commit.txt
+
+Paths in that plan are relative to this unified project root. There is
+no separate Phase 2 source folder. All interface/backend/frontend work
+and the final interface commit remain assigned to Muhammad Umair Ahmad.

@@ -1,4 +1,4 @@
-"""Execute two Module G source mutants in isolation and require the real tests to fail."""
+"""Execute four source mutants in isolation and require the real tests to fail."""
 
 import json
 import os
@@ -8,7 +8,17 @@ import subprocess
 import sys
 import tempfile
 
-MUTATIONS = [('wrong-matrix-dimension', 'planning.py', 'dimensions[split + 1] * dimensions[finish + 1]', 'dimensions[split] * dimensions[finish + 1]', 'tests.test_units.PlanningTests.test_matrix_known_optimum'), ('exclude-full-length-cut', 'planning.py', 'range(1, limit + 1):', 'range(1, limit):', 'tests.test_units.PlanningTests.test_cuts_boundary_and_negative_prices')]
+MUTATIONS = [
+    ('touching-boundary', 'scheduling.py', "window['start'] >= finish", "window['start'] > finish",
+     'tests.test_units.ScheduleTests.test_touching'),
+    ('missing-weight-validation', 'inventory.py', "crate['weight'] <= 0", "crate['weight'] < 0",
+     'tests.test_units.InventoryTests.test_zero_weight_rejected'),
+    ('wrong-matrix-dimension', 'planning.py', 'dimensions[split + 1] * dimensions[finish + 1]',
+     'dimensions[split] * dimensions[finish + 1]', 'tests.test_units.PlanningTests.test_matrix_known_optimum'),
+    ('exclude-full-length-cut', 'planning.py', 'range(1, limit + 1):', 'range(1, limit):',
+     'tests.test_units.PlanningTests.test_cuts_boundary_and_negative_prices'),
+
+]
 
 
 def main():

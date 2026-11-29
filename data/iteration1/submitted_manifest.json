@@ -1,0 +1,8 @@
+{
+  "version": "local-phase1-seed11",
+  "source": "cases.xlsx",
+  "sha256": {
+    "cases.xlsx": "72b93f1066966334a6bc30b0508c8f1adf3748f389d3cd30a763a8d71914e540"
+  },
+  "official_master": false
+}

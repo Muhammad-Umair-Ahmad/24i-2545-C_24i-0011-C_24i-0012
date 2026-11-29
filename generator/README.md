@@ -1,6 +1,6 @@
 # Generator
 
-Writes `cases.xlsx` (50 cases, 20 sheets) from the group seed.
+Writes `data/iteration1/cases.xlsx` (50 cases, 20 sheets) from the group seed.
 
 ## Reproduce
 
@@ -8,7 +8,7 @@ From the project root:
 
 ```bash
 pip install -r requirements.txt
-python -m generator.main --seed 11 --output cases.xlsx
+python -m generator.main --seed 11 --output data/iteration1/cases.xlsx
 ```
 
 On Windows use `python`. On Linux or macOS use `python3`.

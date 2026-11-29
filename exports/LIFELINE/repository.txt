@@ -1,0 +1,5 @@
+Existing repository remote:
+https://github.com/Muhammad-Umair-Ahmad/24i-2545-C_24i-0011-C_24i-0012
+
+Repository management, collaborator access, naming and commits are handled by the group.
+No remote operations or new commits were performed for this Phase 2 implementation.

@@ -1,0 +1,71 @@
+{
+  "verified_through": "running Vite proxy -> FastAPI -> Python campaign solvers",
+  "case_id": "11-00",
+  "crate_id": 1,
+  "old_base_value": 11,
+  "new_base_value": 999999,
+  "cargo_value_before": 200,
+  "cargo_value_after": 1000099,
+  "selected_crates_before": [
+    2,
+    3
+  ],
+  "selected_crates_after": [
+    1,
+    2
+  ],
+  "all_seven_days_updated": true,
+  "consecutive_apply_preserves_previous_edits": true,
+  "original_case_unchanged": true,
+  "daily_checks": [
+    {
+      "day": 1,
+      "base_value": 999999,
+      "effective_value": 999999,
+      "cargo_value": 1000099,
+      "loading_allowed": true
+    },
+    {
+      "day": 2,
+      "base_value": 999999,
+      "effective_value": 999999,
+      "cargo_value": 1000099,
+      "loading_allowed": true
+    },
+    {
+      "day": 3,
+      "base_value": 999999,
+      "effective_value": 1999998,
+      "cargo_value": 0,
+      "loading_allowed": false
+    },
+    {
+      "day": 4,
+      "base_value": 999999,
+      "effective_value": 999999,
+      "cargo_value": 1000099,
+      "loading_allowed": true
+    },
+    {
+      "day": 5,
+      "base_value": 999999,
+      "effective_value": 999999,
+      "cargo_value": 1000099,
+      "loading_allowed": true
+    },
+    {
+      "day": 6,
+      "base_value": 999999,
+      "effective_value": 999999,
+      "cargo_value": 0,
+      "loading_allowed": false
+    },
+    {
+      "day": 7,
+      "base_value": 999999,
+      "effective_value": 999999,
+      "cargo_value": 0,
+      "loading_allowed": false
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "started_at": "2026-11-28T11:00:02+05:00",
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 11:23:37) [Clang 14.0.6 ]",
+  "platform": "macOS-26.1-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "processor": "arm",
+  "logical_cpus": 8,
+  "dataset": {
+    "version": "local-phase1-seed11",
+    "source": "cases.xlsx",
+    "sha256": {
+      "cases.xlsx": "3be25679b8c4b0704a8ec164f157e95bda82f873c9bf2b35aed8b8d0abdb616a"
+    },
+    "official_master": false
+  },
+  "selected_modules": [
+    "A",
+    "B",
+    "C",
+    "E",
+    "G"
+  ],
+  "seed": 11,
+  "warmups": 1,
+  "repetitions": 5,
+  "memory": "separate tracemalloc peak, input allocated before tracing; Python allocations only",
+  "timing": "perf_counter, single-threaded core Python, no tracemalloc or counters in timed runs",
+  "dnf_seconds": 300,
+  "hardware": "",
+  "finished_at": "2026-11-28T11:00:04+05:00"
+}

@@ -1,0 +1,36 @@
+test_all_small_claims (test_integration.WorkbookTests.test_all_small_claims) ... ok
+test_calendar_and_integration (test_integration.WorkbookTests.test_calendar_and_integration) ... ok
+test_corridor_skip (test_integration.WorkbookTests.test_corridor_skip) ... ok
+test_csv_roundtrip_and_faults (test_integration.WorkbookTests.test_csv_roundtrip_and_faults) ... ok
+test_invalid_case (test_integration.WorkbookTests.test_invalid_case) ... ok
+test_traps (test_integration.WorkbookTests.test_traps) ... ok
+test_boundaries (test_units.InventoryTests.test_boundaries) ... ok
+test_random_reference (test_units.InventoryTests.test_random_reference) ... ok
+test_ties_and_large_exact_ratios (test_units.InventoryTests.test_ties_and_large_exact_ratios) ... ok
+test_trap (test_units.InventoryTests.test_trap) ... ok
+test_zero_weight_rejected (test_units.InventoryTests.test_zero_weight_rejected) ... ok
+test_cuts_boundary_and_negative_prices (test_units.PlanningTests.test_cuts_boundary_and_negative_prices) ... ok
+test_cuts_invalid_and_tampered_output (test_units.PlanningTests.test_cuts_invalid_and_tampered_output) ... ok
+test_cuts_known_optimum (test_units.PlanningTests.test_cuts_known_optimum) ... ok
+test_cuts_random_reference (test_units.PlanningTests.test_cuts_random_reference) ... ok
+test_matrix_boundary_ties_and_invalid (test_units.PlanningTests.test_matrix_boundary_ties_and_invalid) ... ok
+test_matrix_counter_and_tampered_output (test_units.PlanningTests.test_matrix_counter_and_tampered_output) ... ok
+test_matrix_known_optimum (test_units.PlanningTests.test_matrix_known_optimum) ... ok
+test_matrix_random_reference (test_units.PlanningTests.test_matrix_random_reference) ... ok
+test_edit_script (test_units.RadioTests.test_edit_script) ... ok
+test_huffman_optimality_and_prefix (test_units.RadioTests.test_huffman_optimality_and_prefix) ... ok
+test_overlap_nearmiss_and_empty (test_units.RadioTests.test_overlap_nearmiss_and_empty) ... ok
+test_random_search (test_units.RadioTests.test_random_search) ... ok
+test_destination_penalty_and_reference (test_units.RouteTests.test_destination_penalty_and_reference) ... ok
+test_invalid (test_units.RouteTests.test_invalid) ... ok
+test_unreachable_and_source (test_units.RouteTests.test_unreachable_and_source) ... ok
+test_empty_and_invalid (test_units.ScheduleTests.test_empty_and_invalid) ... ok
+test_objectives (test_units.ScheduleTests.test_objectives) ... ok
+test_random_reference (test_units.ScheduleTests.test_random_reference) ... ok
+test_touching (test_units.ScheduleTests.test_touching) ... ok
+test_heap_and_sort (test_units.SharedTests.test_heap_and_sort) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 9.709s
+
+OK

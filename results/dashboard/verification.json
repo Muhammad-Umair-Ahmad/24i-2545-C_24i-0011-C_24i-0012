@@ -1,0 +1,124 @@
+{
+  "checked_at": "2026-11-28T11:51:18.715664+05:00",
+  "protected_files_checked": 43,
+  "protected_files_changed": [],
+  "protected_file_sha256": {
+    "generator/__init__.py": "25c04fb788f863ab77a867b3372a96dd7cd8b12cf8b05d8821ff49190df71852",
+    "generator/additional_data.py": "5c11783a8731ec852d960b5bcac658b4a4131d74afe51a914e4cc99188345450",
+    "generator/builder.py": "bc686c93672685e815b2fe64053031f0e4b3b643b0d29b06dcbd5cdbf25a04b2",
+    "generator/claims.py": "3f536177b4a3e231eac7bb617b9714872210618fcc3e8aab58d7b70c3deb5a0b",
+    "generator/inventory.py": "bde765baf80c3f0f89406e45282cc92a362c2d8c9589a21bf0e9ffc707889588",
+    "generator/main.py": "01e97ed6d67147a625ae55455f0e1aa88ce065747f6c188728fa351caaf92a07",
+    "generator/network.py": "bf67dddf0d64fb6a12488678c738578d1ba69c2cb002d1109c9d873ba1ffc9ba",
+    "generator/planning.py": "b94d87924f7e89a99ebbd06c0eadf546723051a2e2dd57247cf00aa9fb93cf7b",
+    "generator/radio.py": "0856daef8d324b26fe16ad428a026d9bb474fdccc4a7eda7a59bea6dc65a0586",
+    "generator/randomness.py": "79084805f0ec997830b38c18ef134bad35a7643ad67afec63cdd556c2d249d7d",
+    "generator/scheduling.py": "8a6ea79088546f11ca9c73b9c04b1b1752d4a100bbfe160ac38e6ae664f5ae96",
+    "generator/schema.py": "02013a81abc3d1cd333bf3a4678bee56cc1f5f8514e32a0fe540ed15f85a8338",
+    "generator/workbook.py": "e14a4a0a9db8458630bd77c0275bbfb682e6ecc27b349e8b7f602a898771b0b1",
+    "run.sh": "830d29d3df683b710544709564184ab194825b898412a3326bac449b19fb8dd4",
+    "src/__init__.py": "16e89a4bba9bf9797b40b74eb9b453ae1e20fb763d59eefe692f2202c7d74c62",
+    "src/analysis.py": "c6361cc690d3c53e36eceb7e50c29d21fc7aa46f756e60585cded09d018e16d3",
+    "src/campaign.py": "04b6d3eff66c70a181af9f266b0366ba7ef00cda56770fa3aa16a74b2970ae31",
+    "src/common.py": "d0ea2491a1fc6c3483665c79f3c47264f27764bfb439d9c4c49e1654cd5f2d76",
+    "src/experiments.py": "7c4fe55db40ca757be74693acb8e3c4bd9f1c4ae8c65fd1ba893f877d56ba038",
+    "src/inventory.py": "0fc7c6130ab3527221c48040af8e10167cfa47deddbb748445b4d8d436c70e6f",
+    "src/loader.py": "3ce53cabe26aa3e7d8a7026769158314fceed4b338dc784dbc9095dde7eab1d5",
+    "src/main.py": "c10b4ea598bceb1b6a20f41bf23cbc8447445e8f9cd966ee4634efd990811a71",
+    "src/planning.py": "8ae106d7c5794fb45a8fbb7b44622d09e1aa8c91bab249ff852634caa2d19a1f",
+    "src/radio.py": "35daddf00971beaedb48a8e099db1d4445873fdb3fe4e68df26f0b3acfdb7ea9",
+    "src/routes.py": "062212f1293bdfaef4aaa234984b6eba51fea1d57ba363b754ae6d73662b662b",
+    "src/scheduling.py": "1654b1c947b4882f187ed7cb39404e9ac2a7318261a9180255926968e64e444a",
+    "src/validation.py": "d97907774ad720208feccc3fd5959af45dd4305ed2697e6bd9bf0c4f796a61f5",
+    "tests/__init__.py": "ad2765e0b30c36eaa98b84766ba85ac19a0eb15d5eec3d9bea2aeaec7ad58ef3",
+    "tests/fault_injection.py": "41eb99262743b7edc53d145a4d96ece3a93ebd9cfed68856e9d49cac667f965e",
+    "tests/reference.py": "46a10b2c6fb125fef356240c0b97c20f927350ffc915214ba66a263a790ada21",
+    "tests/test_integration.py": "fedd4c0aa151a7f04adf8e57e23b3796425da2974d1d7b8faa545da00e318103",
+    "tests/test_units.py": "808839532cd0db372119e7bb006abe78ac8b777520987115133ae41d009dc16c",
+    "validator/__init__.py": "b892a14ae6c6b5db6d522d7b86afc60e1f9fbdd9491c8f961f6b920a7a7c519f",
+    "validator/checks.py": "0ec45c70c2e97d056fcb977aceff5a33fde463bc5789b71895299cab5a09fea8",
+    "validator/main.py": "a3c3daf56258f3b43a9ca0412cef5a59a0ff5af9dfe7b2c9dc80440dda1e131d",
+    "validator/reference.py": "069b39a54d087c60d0255dab87899b7b3822d375e81a96f57b5c244a76b4bf90",
+    "validator/rules.py": "701e2de9c06b6c009cac02958f910cb5cf24703bdbc121ea5df1fe8088ae938a",
+    "validator/scenarios.py": "969019022f1cb0947f441a189ddd9840609c6117959c756776e2e280ef5a3ca2",
+    "validator/service.py": "caa21458c2558860b7ba3fe9cc4ae5e02ee2b3a75c274fc6a4aae74e9c6d636a",
+    "validator/test_rejections.py": "60c9fe942e555fb45acaee977f894de4621c29861d07a337e6b1fa8fc7249faa",
+    "validator/traps.py": "c451f0c2ce3e7d401efd650915068f12e2a717f733163eaf140cb7b6a6c70cd4",
+    "validator/variety.py": "f065bb567747345603d6de768fff7deaa76611f78b414e5e432f323638bd89b7",
+    "validator/workbook.py": "1571174f1dffc501738837e194b0e23f8487907d07d3b716eadac6ebd3f9afed"
+  },
+  "dataset": {
+    "version": "local-phase1-seed11",
+    "source": "cases.xlsx",
+    "sha256": {
+      "cases.xlsx": "3be25679b8c4b0704a8ec164f157e95bda82f873c9bf2b35aed8b8d0abdb616a"
+    },
+    "official_master": false
+  },
+  "checks": {
+    "existing_core_unit_reference_integration_tests": {
+      "passed": 31
+    },
+    "adapter_contract_tests": {
+      "passed": 6
+    },
+    "frontend_projection_story_and_offline_tests": {
+      "passed": 8
+    },
+    "all_cases_via_adapter": {
+      "passed": 50,
+      "campaign_days": 350,
+      "tier_s_claims_verified": 20
+    },
+    "original_run_sh": {
+      "passed": true,
+      "scope": "isolated temporary copy; default generation, validation, tests, faults, campaigns"
+    },
+    "original_run_sh_full": {
+      "passed": true,
+      "scope": "same temporary copy; includes full experiments and plots"
+    },
+    "typescript_and_production_build": {
+      "passed": true
+    },
+    "combined_launcher_and_vite_proxy": {
+      "passed": true
+    },
+    "launcher_shutdown_both_ports_closed": {
+      "passed": true
+    },
+    "npm_dependency_audit": {
+      "known_vulnerabilities": 0
+    },
+    "browser": {
+      "observed": [
+        "3D terrain, reflective water and real route overlay",
+        "offline snapshot rendering",
+        "live Python bridge",
+        "unreachable Day 3 empty cargo",
+        "Day 7 open evacuation with empty cargo",
+        "Module G scalar costs and full-length cut plan",
+        "450-run, 18-fit and four-mutation benchmark modal"
+      ],
+      "small_sector_fps_observed": 60,
+      "fps_scope": "Point observation on case 11-00 in native Chrome, not a sustained or cross-device performance benchmark. Large-sector rendering and mobile layout were not browser-profiled."
+    }
+  },
+  "offline_cases": [
+    "11-00",
+    "11-04",
+    "11-20",
+    "11-40",
+    "11-46",
+    "11-47",
+    "11-48",
+    "11-49"
+  ],
+  "fallback_bytes": 16754465,
+  "environment": {
+    "python": "3.13.5",
+    "fastapi": "0.135.3",
+    "uvicorn": "0.40.0",
+    "openpyxl": "3.1.5"
+  }
+}

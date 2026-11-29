@@ -1,0 +1,13 @@
+LIFELINE seven-day campaign | case 11-47 | A B C E G
+Day Event               Trip    Route   Cargo  Rescue  Cargo gain  Route saved
+  1 Normal              True       11     200    2922          89            0
+  2 Storm               True       49     200    2962          89            0
+  3 Food shortage       True       66     200    3042          89            0
+  4 Dangerous area      True       13     200    2954          89            0
+  5 Medical emergency   True       33     200    3116          67            0
+  6 Flood               True       66     200    2922          89            0
+  7 Evacuation          True       11       0    2962           0            0
+Radio: 6 phrases, edit distance 3, payload 319127 bits
+G chain: 1247774 scalar multiplications; left-fold baseline 45901725
+G drum: length 1331, value 162208; ratio baseline 162208
+Calendar alarm arrivals are recorded as metadata; no alarm dispatcher is selected.

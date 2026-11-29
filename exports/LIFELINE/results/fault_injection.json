@@ -1,0 +1,30 @@
+[
+  {
+    "mutation": "touching-boundary",
+    "test": "tests.test_units.ScheduleTests.test_touching",
+    "detected": true,
+    "returncode": 1,
+    "output": "F\n======================================================================\nFAIL: test_touching (tests.test_units.ScheduleTests.test_touching)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/private/var/folders/qj/839h502n14569b24d6v3h7dh0000gn/T/tmpnli25bpa/tests/test_units.py\", line 58, in test_touching\n    self.assertEqual(scheduling.greedy(rows)['count'], 2)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 1 != 2\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (failures=1)\n"
+  },
+  {
+    "mutation": "missing-weight-validation",
+    "test": "tests.test_units.InventoryTests.test_zero_weight_rejected",
+    "detected": true,
+    "returncode": 1,
+    "output": "F\n======================================================================\nFAIL: test_zero_weight_rejected (tests.test_units.InventoryTests.test_zero_weight_rejected)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/private/var/folders/qj/839h502n14569b24d6v3h7dh0000gn/T/tmp4pkt3ie5/tests/test_units.py\", line 29, in test_zero_weight_rejected\n    with self.assertRaises(ValueError):\n         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (failures=1)\n"
+  },
+  {
+    "mutation": "wrong-matrix-dimension",
+    "test": "tests.test_units.PlanningTests.test_matrix_known_optimum",
+    "detected": true,
+    "returncode": 1,
+    "output": "F\n======================================================================\nFAIL: test_matrix_known_optimum (tests.test_units.PlanningTests.test_matrix_known_optimum)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/private/var/folders/qj/839h502n14569b24d6v3h7dh0000gn/T/tmp326h36q8/tests/test_units.py\", line 166, in test_matrix_known_optimum\n    self.assertEqual(answer['cost'], 1500)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 20050 != 1500\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (failures=1)\n"
+  },
+  {
+    "mutation": "exclude-full-length-cut",
+    "test": "tests.test_units.PlanningTests.test_cuts_boundary_and_negative_prices",
+    "detected": true,
+    "returncode": 1,
+    "output": "E\n======================================================================\nERROR: test_cuts_boundary_and_negative_prices (tests.test_units.PlanningTests.test_cuts_boundary_and_negative_prices)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/private/var/folders/qj/839h502n14569b24d6v3h7dh0000gn/T/tmpdmoh4mvo/tests/test_units.py\", line 208, in test_cuts_boundary_and_negative_prices\n    answer = planning.cut_drum([{'length': 1, 'price': -3}], baseline=baseline)\n  File \"/private/var/folders/qj/839h502n14569b24d6v3h7dh0000gn/T/tmpdmoh4mvo/src/planning.py\", line 133, in cut_drum\n    raise ValueError('no feasible whole-drum decomposition')\nValueError: no feasible whole-drum decomposition\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (errors=1)\n"
+  }
+]

@@ -1,0 +1,36 @@
+LIFELINE — CURRENT UNIFIED PROJECT HANDOFF
+=========================================
+
+The archive contains one LIFELINE/ project folder combining both phases
+and the current dashboard. It replaces the earlier nested-phase layout.
+
+Open LIFELINE/ as your project folder. Commands run from that folder:
+  ./start_ui.sh                 dashboard + API
+  ./run.sh --skip-generation    validate, test and run the saved dataset
+  ./run.sh                      regenerate, validate, test and run campaigns
+
+Dashboard: http://127.0.0.1:5173
+API:       http://127.0.0.1:8000/docs
+Requirements: Python 3.12+, Node.js 22+, npm; POSIX shell/WSL on Windows.
+The first launch installs missing dependencies and needs Internet access.
+If executable permissions are lost during extraction:
+  chmod +x start_ui.sh run.sh
+
+Read members.txt for the updated roster and planned responsibilities.
+Read commit.txt for individual numbered Git steps.
+Umair owns A/G, integration and the complete backend/frontend interface.
+Najam owns B/network work. Khadija owns C/E and validation coordination.
+Interface work is ongoing; Umair's final interface commit remains last.
+
+The archive includes source, lockfiles, data, original submitted evidence,
+reports, test code and current results. Installed dependencies, environments,
+caches, build output, old ZIPs and Git metadata are intentionally excluded.
+
+To work in the shared Git repository, copy the unified contents into your
+own clone, preserving that clone's .git directory. Do not copy the folder
+as a nested phase project. The remote branch is Main (capital M). Review
+actual diffs and use your own account; the plan does not establish past
+authorship or create commits automatically.
+
+The exports/ archives and recovery paths mentioned in the layout notes
+refer to the original local workspace and are not bundled in this handoff.
