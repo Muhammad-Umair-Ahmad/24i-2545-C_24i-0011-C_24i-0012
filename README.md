@@ -63,7 +63,7 @@ Use `.venv/bin/python` instead of `python3` when using the project environment. 
 
 Section 7.4 says to act "for the modules you chose." Since D is not selected, no incident release-order algorithm is implemented or benchmarked. The original 20-sheet workbook still includes incidents, as required by Iteration 1. Day-2 and day-5 alarm arrivals are recorded only as calendar metadata. A, B and C provide the required connected campaign decisions. E and G inputs have no prescribed calendar change, so they are solved once per case and their checked decisions and baseline differences are attached to every day. This scope interpretation is stated in the report.
 
-This satisfies the module-selection and integration requirements. Course-wide master evaluation, pre-run prediction commits and member contribution history are separate submission evidence; they are not supplied or invented here.
+This satisfies the module-selection and integration requirements. Course-wide master evaluation, the original proposal PDF, pre-run prediction commits and member contribution history are separate submission evidence; they are not supplied or invented here.
 
 ## Project layout
 
@@ -150,7 +150,7 @@ Ranked whole-engine failure modes:
 
 31 tests pass, including random exhaustive G references, all 20 tier-S drum claims, small matrix-chain references, calendar integration and all four original traps. Four source mutants are detected. `results/tests_latest.txt`, `fault_injection.json` and `pipeline_run.txt` retain the evidence. Campaigns show every chosen-module decision and constraint check for 35 days. `report.pdf` contains the complete requirement mapping, explanations, pseudocode, measurements, selection record and references.
 
-The data version is `local-phase1-seed11`: 20 S, 20 M, 6 L and 4 X cases. The report uses the current regenerated workbook whose checksum is saved in its environment record. The preserved submitted workbook has identical table values; Excel archive metadata can change byte hashes. Evaluation on the official merged master, per-member contributions and the required repository history remain group responsibilities. No stock depletion, expiry rule, multiple rescue teams or uncertain travel model is added. The tactical dashboard is a separate adapter and frontend; it leaves the algorithm pipeline intact.
+The data version is `local-phase1-seed11`: 20 S, 20 M, 6 L and 4 X cases. The report uses the current regenerated workbook whose checksum is saved in its environment record. The preserved submitted workbook has identical table values; Excel archive metadata can change byte hashes. Evaluation on the official merged master, the missing proposal PDF, per-member contributions and the required repository history remain group responsibilities. No stock depletion, expiry rule, multiple rescue teams or uncertain travel model is added. The tactical dashboard is a separate adapter and frontend; it leaves the algorithm pipeline intact.
 
 ## Tactical dashboard startup
 
