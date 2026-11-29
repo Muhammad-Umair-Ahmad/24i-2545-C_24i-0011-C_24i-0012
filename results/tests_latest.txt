@@ -31,6 +31,6 @@ test_touching (test_units.ScheduleTests.test_touching) ... ok
 test_heap_and_sort (test_units.SharedTests.test_heap_and_sort) ... ok
 
 ----------------------------------------------------------------------
-Ran 31 tests in 9.722s
+Ran 31 tests in 10.184s
 
 OK

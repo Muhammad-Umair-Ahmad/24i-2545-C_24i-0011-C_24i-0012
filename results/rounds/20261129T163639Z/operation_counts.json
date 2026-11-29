@@ -1,0 +1,947 @@
+[
+  {
+    "experiment": "cargo",
+    "algorithm": "Lifeline Exact Load",
+    "size": 16,
+    "counters": {
+      "pre_comparisons": 32,
+      "pre_moves": 64,
+      "items": 16,
+      "cells": 1256
+    }
+  },
+  {
+    "experiment": "cargo",
+    "algorithm": "Lifeline Ratio Load",
+    "size": 16,
+    "counters": {
+      "pre_comparisons": 35,
+      "pre_moves": 64,
+      "items": 16
+    }
+  },
+  {
+    "experiment": "cargo",
+    "algorithm": "Lifeline Exact Load",
+    "size": 32,
+    "counters": {
+      "pre_comparisons": 80,
+      "pre_moves": 160,
+      "items": 32,
+      "cells": 5488
+    }
+  },
+  {
+    "experiment": "cargo",
+    "algorithm": "Lifeline Ratio Load",
+    "size": 32,
+    "counters": {
+      "pre_comparisons": 92,
+      "pre_moves": 160,
+      "items": 32
+    }
+  },
+  {
+    "experiment": "cargo",
+    "algorithm": "Lifeline Exact Load",
+    "size": 64,
+    "counters": {
+      "pre_comparisons": 192,
+      "pre_moves": 384,
+      "items": 64,
+      "cells": 19805
+    }
+  },
+  {
+    "experiment": "cargo",
+    "algorithm": "Lifeline Ratio Load",
+    "size": 64,
+    "counters": {
+      "pre_comparisons": 265,
+      "pre_moves": 384,
+      "items": 64
+    }
+  },
+  {
+    "experiment": "cargo",
+    "algorithm": "Lifeline Exact Load",
+    "size": 128,
+    "counters": {
+      "pre_comparisons": 448,
+      "pre_moves": 896,
+      "items": 128,
+      "cells": 77310
+    }
+  },
+  {
+    "experiment": "cargo",
+    "algorithm": "Lifeline Ratio Load",
+    "size": 128,
+    "counters": {
+      "pre_comparisons": 672,
+      "pre_moves": 896,
+      "items": 128
+    }
+  },
+  {
+    "experiment": "cargo",
+    "algorithm": "Lifeline Exact Load",
+    "size": 256,
+    "counters": {
+      "pre_comparisons": 1024,
+      "pre_moves": 2048,
+      "items": 256,
+      "cells": 294568
+    }
+  },
+  {
+    "experiment": "cargo",
+    "algorithm": "Lifeline Ratio Load",
+    "size": 256,
+    "counters": {
+      "pre_comparisons": 1647,
+      "pre_moves": 2048,
+      "items": 256
+    }
+  },
+  {
+    "experiment": "routes",
+    "algorithm": "Lifeline Dijkstra Route",
+    "size": 32,
+    "counters": {
+      "pre_edges": 128,
+      "pre_comparisons": 130,
+      "pre_moves": 288,
+      "nodes": 64,
+      "queue_ops": 143,
+      "edges": 256,
+      "moves": 314,
+      "relaxations": 128,
+      "comparisons": 260
+    }
+  },
+  {
+    "experiment": "routes",
+    "algorithm": "Lifeline Level Route",
+    "size": 32,
+    "counters": {
+      "pre_edges": 128,
+      "pre_comparisons": 130,
+      "pre_moves": 288,
+      "nodes": 32,
+      "queue_ops": 63,
+      "edges": 128
+    }
+  },
+  {
+    "experiment": "routes",
+    "algorithm": "Lifeline Dijkstra Route",
+    "size": 64,
+    "counters": {
+      "pre_edges": 256,
+      "pre_comparisons": 260,
+      "pre_moves": 573,
+      "nodes": 128,
+      "queue_ops": 293,
+      "edges": 512,
+      "moves": 826,
+      "relaxations": 256,
+      "comparisons": 704
+    }
+  },
+  {
+    "experiment": "routes",
+    "algorithm": "Lifeline Level Route",
+    "size": 64,
+    "counters": {
+      "pre_edges": 256,
+      "pre_comparisons": 260,
+      "pre_moves": 573,
+      "nodes": 64,
+      "queue_ops": 127,
+      "edges": 256
+    }
+  },
+  {
+    "experiment": "routes",
+    "algorithm": "Lifeline Dijkstra Route",
+    "size": 128,
+    "counters": {
+      "pre_edges": 512,
+      "pre_comparisons": 504,
+      "pre_moves": 1126,
+      "nodes": 256,
+      "queue_ops": 591,
+      "edges": 1024,
+      "moves": 1940,
+      "relaxations": 512,
+      "comparisons": 1716
+    }
+  },
+  {
+    "experiment": "routes",
+    "algorithm": "Lifeline Level Route",
+    "size": 128,
+    "counters": {
+      "pre_edges": 512,
+      "pre_comparisons": 504,
+      "pre_moves": 1126,
+      "nodes": 128,
+      "queue_ops": 255,
+      "edges": 512
+    }
+  },
+  {
+    "experiment": "routes",
+    "algorithm": "Lifeline Dijkstra Route",
+    "size": 256,
+    "counters": {
+      "pre_edges": 1024,
+      "pre_comparisons": 1013,
+      "pre_moves": 2246,
+      "nodes": 512,
+      "queue_ops": 1161,
+      "edges": 2048,
+      "moves": 4336,
+      "relaxations": 1024,
+      "comparisons": 3941
+    }
+  },
+  {
+    "experiment": "routes",
+    "algorithm": "Lifeline Level Route",
+    "size": 256,
+    "counters": {
+      "pre_edges": 1024,
+      "pre_comparisons": 1013,
+      "pre_moves": 2246,
+      "nodes": 256,
+      "queue_ops": 511,
+      "edges": 1024
+    }
+  },
+  {
+    "experiment": "routes",
+    "algorithm": "Lifeline Dijkstra Route",
+    "size": 512,
+    "counters": {
+      "pre_edges": 2048,
+      "pre_comparisons": 2035,
+      "pre_moves": 4514,
+      "nodes": 1024,
+      "queue_ops": 2345,
+      "edges": 4096,
+      "moves": 10112,
+      "relaxations": 2048,
+      "comparisons": 9291
+    }
+  },
+  {
+    "experiment": "routes",
+    "algorithm": "Lifeline Level Route",
+    "size": 512,
+    "counters": {
+      "pre_edges": 2048,
+      "pre_comparisons": 2035,
+      "pre_moves": 4514,
+      "nodes": 512,
+      "queue_ops": 1023,
+      "edges": 2048
+    }
+  },
+  {
+    "experiment": "windows",
+    "algorithm": "Lifeline Weighted Windows",
+    "size": 64,
+    "counters": {
+      "pre_comparisons": 226,
+      "pre_moves": 384,
+      "cells": 64,
+      "pre_search_comparisons": 280
+    }
+  },
+  {
+    "experiment": "windows",
+    "algorithm": "Lifeline Finish Windows",
+    "size": 64,
+    "counters": {
+      "pre_comparisons": 226,
+      "pre_moves": 384,
+      "items": 64
+    }
+  },
+  {
+    "experiment": "windows",
+    "algorithm": "Lifeline Weighted Windows",
+    "size": 128,
+    "counters": {
+      "pre_comparisons": 510,
+      "pre_moves": 896,
+      "cells": 128,
+      "pre_search_comparisons": 680
+    }
+  },
+  {
+    "experiment": "windows",
+    "algorithm": "Lifeline Finish Windows",
+    "size": 128,
+    "counters": {
+      "pre_comparisons": 510,
+      "pre_moves": 896,
+      "items": 128
+    }
+  },
+  {
+    "experiment": "windows",
+    "algorithm": "Lifeline Weighted Windows",
+    "size": 256,
+    "counters": {
+      "pre_comparisons": 1207,
+      "pre_moves": 2048,
+      "cells": 256,
+      "pre_search_comparisons": 1630
+    }
+  },
+  {
+    "experiment": "windows",
+    "algorithm": "Lifeline Finish Windows",
+    "size": 256,
+    "counters": {
+      "pre_comparisons": 1207,
+      "pre_moves": 2048,
+      "items": 256
+    }
+  },
+  {
+    "experiment": "windows",
+    "algorithm": "Lifeline Weighted Windows",
+    "size": 512,
+    "counters": {
+      "pre_comparisons": 2969,
+      "pre_moves": 4608,
+      "cells": 512,
+      "pre_search_comparisons": 3821
+    }
+  },
+  {
+    "experiment": "windows",
+    "algorithm": "Lifeline Finish Windows",
+    "size": 512,
+    "counters": {
+      "pre_comparisons": 2969,
+      "pre_moves": 4608,
+      "items": 512
+    }
+  },
+  {
+    "experiment": "windows",
+    "algorithm": "Lifeline Weighted Windows",
+    "size": 1024,
+    "counters": {
+      "pre_comparisons": 6871,
+      "pre_moves": 10240,
+      "cells": 1024,
+      "pre_search_comparisons": 8697
+    }
+  },
+  {
+    "experiment": "windows",
+    "algorithm": "Lifeline Finish Windows",
+    "size": 1024,
+    "counters": {
+      "pre_comparisons": 6871,
+      "pre_moves": 10240,
+      "items": 1024
+    }
+  },
+  {
+    "experiment": "search",
+    "algorithm": "Lifeline KMP Radio",
+    "size": 256,
+    "counters": {
+      "pre_characters": 77,
+      "pre_entries": 39,
+      "characters": 265
+    }
+  },
+  {
+    "experiment": "search",
+    "algorithm": "Lifeline Naive Radio",
+    "size": 256,
+    "counters": {
+      "characters": 225
+    }
+  },
+  {
+    "experiment": "near_miss",
+    "algorithm": "Lifeline KMP Radio",
+    "size": 256,
+    "counters": {
+      "pre_characters": 77,
+      "pre_entries": 39,
+      "characters": 473
+    }
+  },
+  {
+    "experiment": "near_miss",
+    "algorithm": "Lifeline Naive Radio",
+    "size": 256,
+    "counters": {
+      "characters": 8680
+    }
+  },
+  {
+    "experiment": "search",
+    "algorithm": "Lifeline KMP Radio",
+    "size": 512,
+    "counters": {
+      "pre_characters": 77,
+      "pre_entries": 39,
+      "characters": 526
+    }
+  },
+  {
+    "experiment": "search",
+    "algorithm": "Lifeline Naive Radio",
+    "size": 512,
+    "counters": {
+      "characters": 485
+    }
+  },
+  {
+    "experiment": "near_miss",
+    "algorithm": "Lifeline KMP Radio",
+    "size": 512,
+    "counters": {
+      "pre_characters": 77,
+      "pre_entries": 39,
+      "characters": 985
+    }
+  },
+  {
+    "experiment": "near_miss",
+    "algorithm": "Lifeline Naive Radio",
+    "size": 512,
+    "counters": {
+      "characters": 18920
+    }
+  },
+  {
+    "experiment": "search",
+    "algorithm": "Lifeline KMP Radio",
+    "size": 1024,
+    "counters": {
+      "pre_characters": 77,
+      "pre_entries": 39,
+      "characters": 1052
+    }
+  },
+  {
+    "experiment": "search",
+    "algorithm": "Lifeline Naive Radio",
+    "size": 1024,
+    "counters": {
+      "characters": 1011
+    }
+  },
+  {
+    "experiment": "near_miss",
+    "algorithm": "Lifeline KMP Radio",
+    "size": 1024,
+    "counters": {
+      "pre_characters": 77,
+      "pre_entries": 39,
+      "characters": 2009
+    }
+  },
+  {
+    "experiment": "near_miss",
+    "algorithm": "Lifeline Naive Radio",
+    "size": 1024,
+    "counters": {
+      "characters": 39400
+    }
+  },
+  {
+    "experiment": "search",
+    "algorithm": "Lifeline KMP Radio",
+    "size": 2048,
+    "counters": {
+      "pre_characters": 77,
+      "pre_entries": 39,
+      "characters": 2143
+    }
+  },
+  {
+    "experiment": "search",
+    "algorithm": "Lifeline Naive Radio",
+    "size": 2048,
+    "counters": {
+      "characters": 3358
+    }
+  },
+  {
+    "experiment": "near_miss",
+    "algorithm": "Lifeline KMP Radio",
+    "size": 2048,
+    "counters": {
+      "pre_characters": 77,
+      "pre_entries": 39,
+      "characters": 4057
+    }
+  },
+  {
+    "experiment": "near_miss",
+    "algorithm": "Lifeline Naive Radio",
+    "size": 2048,
+    "counters": {
+      "characters": 80360
+    }
+  },
+  {
+    "experiment": "search",
+    "algorithm": "Lifeline KMP Radio",
+    "size": 4096,
+    "counters": {
+      "pre_characters": 77,
+      "pre_entries": 39,
+      "characters": 4315
+    }
+  },
+  {
+    "experiment": "search",
+    "algorithm": "Lifeline Naive Radio",
+    "size": 4096,
+    "counters": {
+      "characters": 7336
+    }
+  },
+  {
+    "experiment": "near_miss",
+    "algorithm": "Lifeline KMP Radio",
+    "size": 4096,
+    "counters": {
+      "pre_characters": 77,
+      "pre_entries": 39,
+      "characters": 8153
+    }
+  },
+  {
+    "experiment": "near_miss",
+    "algorithm": "Lifeline Naive Radio",
+    "size": 4096,
+    "counters": {
+      "characters": 162280
+    }
+  },
+  {
+    "experiment": "edit",
+    "algorithm": "Lifeline Compact Edit",
+    "size": 16,
+    "counters": {
+      "cells": 256
+    }
+  },
+  {
+    "experiment": "edit",
+    "algorithm": "Lifeline Matrix Edit",
+    "size": 16,
+    "counters": {
+      "cells": 256
+    }
+  },
+  {
+    "experiment": "edit",
+    "algorithm": "Lifeline Compact Edit",
+    "size": 32,
+    "counters": {
+      "cells": 1024
+    }
+  },
+  {
+    "experiment": "edit",
+    "algorithm": "Lifeline Matrix Edit",
+    "size": 32,
+    "counters": {
+      "cells": 1024
+    }
+  },
+  {
+    "experiment": "edit",
+    "algorithm": "Lifeline Compact Edit",
+    "size": 64,
+    "counters": {
+      "cells": 4096
+    }
+  },
+  {
+    "experiment": "edit",
+    "algorithm": "Lifeline Matrix Edit",
+    "size": 64,
+    "counters": {
+      "cells": 4096
+    }
+  },
+  {
+    "experiment": "edit",
+    "algorithm": "Lifeline Compact Edit",
+    "size": 128,
+    "counters": {
+      "cells": 16384
+    }
+  },
+  {
+    "experiment": "edit",
+    "algorithm": "Lifeline Matrix Edit",
+    "size": 128,
+    "counters": {
+      "cells": 16384
+    }
+  },
+  {
+    "experiment": "edit",
+    "algorithm": "Lifeline Compact Edit",
+    "size": 256,
+    "counters": {
+      "cells": 65536
+    }
+  },
+  {
+    "experiment": "edit",
+    "algorithm": "Lifeline Matrix Edit",
+    "size": 256,
+    "counters": {
+      "cells": 65536
+    }
+  },
+  {
+    "experiment": "compression",
+    "algorithm": "Lifeline Heap Huffman",
+    "size": 512,
+    "counters": {
+      "pre_symbols": 512,
+      "queue_ops": 146,
+      "moves": 628,
+      "comparisons": 522,
+      "merges": 36,
+      "symbols": 512
+    }
+  },
+  {
+    "experiment": "compression",
+    "algorithm": "Lifeline Scan Huffman",
+    "size": 512,
+    "counters": {
+      "pre_symbols": 512,
+      "comparisons": 1296,
+      "moves": 997,
+      "merges": 36,
+      "symbols": 512
+    }
+  },
+  {
+    "experiment": "compression",
+    "algorithm": "Lifeline Heap Huffman",
+    "size": 1024,
+    "counters": {
+      "pre_symbols": 1024,
+      "queue_ops": 146,
+      "moves": 624,
+      "comparisons": 526,
+      "merges": 36,
+      "symbols": 1024
+    }
+  },
+  {
+    "experiment": "compression",
+    "algorithm": "Lifeline Scan Huffman",
+    "size": 1024,
+    "counters": {
+      "pre_symbols": 1024,
+      "comparisons": 1296,
+      "moves": 983,
+      "merges": 36,
+      "symbols": 1024
+    }
+  },
+  {
+    "experiment": "compression",
+    "algorithm": "Lifeline Heap Huffman",
+    "size": 2048,
+    "counters": {
+      "pre_symbols": 2048,
+      "queue_ops": 146,
+      "moves": 648,
+      "comparisons": 528,
+      "merges": 36,
+      "symbols": 2048
+    }
+  },
+  {
+    "experiment": "compression",
+    "algorithm": "Lifeline Scan Huffman",
+    "size": 2048,
+    "counters": {
+      "pre_symbols": 2048,
+      "comparisons": 1296,
+      "moves": 967,
+      "merges": 36,
+      "symbols": 2048
+    }
+  },
+  {
+    "experiment": "compression",
+    "algorithm": "Lifeline Heap Huffman",
+    "size": 4096,
+    "counters": {
+      "pre_symbols": 4096,
+      "queue_ops": 146,
+      "moves": 634,
+      "comparisons": 522,
+      "merges": 36,
+      "symbols": 4096
+    }
+  },
+  {
+    "experiment": "compression",
+    "algorithm": "Lifeline Scan Huffman",
+    "size": 4096,
+    "counters": {
+      "pre_symbols": 4096,
+      "comparisons": 1296,
+      "moves": 972,
+      "merges": 36,
+      "symbols": 4096
+    }
+  },
+  {
+    "experiment": "compression",
+    "algorithm": "Lifeline Heap Huffman",
+    "size": 8192,
+    "counters": {
+      "pre_symbols": 8192,
+      "queue_ops": 146,
+      "moves": 642,
+      "comparisons": 529,
+      "merges": 36,
+      "symbols": 8192
+    }
+  },
+  {
+    "experiment": "compression",
+    "algorithm": "Lifeline Scan Huffman",
+    "size": 8192,
+    "counters": {
+      "pre_symbols": 8192,
+      "comparisons": 1296,
+      "moves": 956,
+      "merges": 36,
+      "symbols": 8192
+    }
+  },
+  {
+    "experiment": "chain",
+    "algorithm": "Lifeline Chain DP",
+    "size": 8,
+    "counters": {
+      "pre_dimensions": 9,
+      "split_evaluations": 84,
+      "cells": 28
+    }
+  },
+  {
+    "experiment": "chain",
+    "algorithm": "Lifeline Left Fold",
+    "size": 8,
+    "counters": {
+      "pre_dimensions": 9,
+      "cost_evaluations": 7
+    }
+  },
+  {
+    "experiment": "chain",
+    "algorithm": "Lifeline Chain DP",
+    "size": 16,
+    "counters": {
+      "pre_dimensions": 17,
+      "split_evaluations": 680,
+      "cells": 120
+    }
+  },
+  {
+    "experiment": "chain",
+    "algorithm": "Lifeline Left Fold",
+    "size": 16,
+    "counters": {
+      "pre_dimensions": 17,
+      "cost_evaluations": 15
+    }
+  },
+  {
+    "experiment": "chain",
+    "algorithm": "Lifeline Chain DP",
+    "size": 32,
+    "counters": {
+      "pre_dimensions": 33,
+      "split_evaluations": 5456,
+      "cells": 496
+    }
+  },
+  {
+    "experiment": "chain",
+    "algorithm": "Lifeline Left Fold",
+    "size": 32,
+    "counters": {
+      "pre_dimensions": 33,
+      "cost_evaluations": 31
+    }
+  },
+  {
+    "experiment": "chain",
+    "algorithm": "Lifeline Chain DP",
+    "size": 64,
+    "counters": {
+      "pre_dimensions": 65,
+      "split_evaluations": 43680,
+      "cells": 2016
+    }
+  },
+  {
+    "experiment": "chain",
+    "algorithm": "Lifeline Left Fold",
+    "size": 64,
+    "counters": {
+      "pre_dimensions": 65,
+      "cost_evaluations": 63
+    }
+  },
+  {
+    "experiment": "chain",
+    "algorithm": "Lifeline Chain DP",
+    "size": 128,
+    "counters": {
+      "pre_dimensions": 129,
+      "split_evaluations": 349504,
+      "cells": 8128
+    }
+  },
+  {
+    "experiment": "chain",
+    "algorithm": "Lifeline Left Fold",
+    "size": 128,
+    "counters": {
+      "pre_dimensions": 129,
+      "cost_evaluations": 127
+    }
+  },
+  {
+    "experiment": "cuts",
+    "algorithm": "Lifeline Cut DP",
+    "size": 16,
+    "counters": {
+      "pre_items": 16,
+      "cut_evaluations": 136,
+      "cells": 16,
+      "pieces": 4
+    }
+  },
+  {
+    "experiment": "cuts",
+    "algorithm": "Lifeline Ratio Cuts",
+    "size": 16,
+    "counters": {
+      "pre_items": 16,
+      "pre_comparisons": 16,
+      "pre_entries": 16,
+      "pieces": 4
+    }
+  },
+  {
+    "experiment": "cuts",
+    "algorithm": "Lifeline Cut DP",
+    "size": 32,
+    "counters": {
+      "pre_items": 32,
+      "cut_evaluations": 528,
+      "cells": 32,
+      "pieces": 8
+    }
+  },
+  {
+    "experiment": "cuts",
+    "algorithm": "Lifeline Ratio Cuts",
+    "size": 32,
+    "counters": {
+      "pre_items": 32,
+      "pre_comparisons": 32,
+      "pre_entries": 32,
+      "pieces": 8
+    }
+  },
+  {
+    "experiment": "cuts",
+    "algorithm": "Lifeline Cut DP",
+    "size": 64,
+    "counters": {
+      "pre_items": 64,
+      "cut_evaluations": 2080,
+      "cells": 64,
+      "pieces": 16
+    }
+  },
+  {
+    "experiment": "cuts",
+    "algorithm": "Lifeline Ratio Cuts",
+    "size": 64,
+    "counters": {
+      "pre_items": 64,
+      "pre_comparisons": 64,
+      "pre_entries": 64,
+      "pieces": 16
+    }
+  },
+  {
+    "experiment": "cuts",
+    "algorithm": "Lifeline Cut DP",
+    "size": 128,
+    "counters": {
+      "pre_items": 128,
+      "cut_evaluations": 8256,
+      "cells": 128,
+      "pieces": 32
+    }
+  },
+  {
+    "experiment": "cuts",
+    "algorithm": "Lifeline Ratio Cuts",
+    "size": 128,
+    "counters": {
+      "pre_items": 128,
+      "pre_comparisons": 128,
+      "pre_entries": 128,
+      "pieces": 32
+    }
+  },
+  {
+    "experiment": "cuts",
+    "algorithm": "Lifeline Cut DP",
+    "size": 256,
+    "counters": {
+      "pre_items": 256,
+      "cut_evaluations": 32896,
+      "cells": 256,
+      "pieces": 64
+    }
+  },
+  {
+    "experiment": "cuts",
+    "algorithm": "Lifeline Ratio Cuts",
+    "size": 256,
+    "counters": {
+      "pre_items": 256,
+      "pre_comparisons": 256,
+      "pre_entries": 256,
+      "pieces": 64
+    }
+  }
+]
